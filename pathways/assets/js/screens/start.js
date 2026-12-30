@@ -18,14 +18,14 @@
 
 import {
   getState, setYear, YEARS, markStart, markWelcome, setYearLevel, toggleEnjoy,
-} from '../state.js?v=7.6';
-import { reach } from '../engine/reach.js?v=7.6';
-import { evalPlan, isLower } from '../engine/years.js?v=7.6';
-import { signalHtml } from '../ui/signal.js?v=7.6';
-import { stepArt } from '../ui/scenes.js?v=7.6';
-import { subjTile, patchTile } from './year.js?v=7.6';
-import { esc, onAction } from '../ui/dom.js?v=7.6';
-import { icon } from '../ui/icons.js?v=7.6';
+} from '../state.js?v=7.5';
+import { reach } from '../engine/reach.js?v=7.5';
+import { evalPlan, isLower } from '../engine/years.js?v=7.5';
+import { signalHtml } from '../ui/signal.js?v=7.5';
+import { stepArt } from '../ui/scenes.js?v=7.5';
+import { subjTile, patchTile } from './year.js?v=7.5';
+import { esc, onAction } from '../ui/dom.js?v=7.5';
+import { icon } from '../ui/icons.js?v=7.5';
 
 const ORDER = ['me', 'year', 'levels'];
 const LABEL = Object.fromEntries(YEARS.map((y) => [y.id, y.label]));

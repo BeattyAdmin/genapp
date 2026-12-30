@@ -22,10 +22,10 @@
 // printed handout always reproduces it. Old links to the parent and
 // counsellor tabs open What changed.
 
-import { getState, YEARS } from '../state.js?v=7.6';
-import { esc, onAction } from '../ui/dom.js?v=7.6';
-import { decorate } from '../ui/glossary.js?v=7.6';
-import { icon } from '../ui/icons.js?v=7.6';
+import { getState, YEARS } from '../state.js?v=7.5';
+import { esc, onAction } from '../ui/dom.js?v=7.5';
+import { decorate } from '../ui/glossary.js?v=7.5';
+import { icon } from '../ui/icons.js?v=7.5';
 
 const PAGES = [
   { id: 'changed', label: 'What changed', k: 'New to subject levels?', h1: 'What changed' },
@@ -229,7 +229,7 @@ function teacherTab(api) {
     <summary>More</summary>
     <p style="max-width:65ch">Nothing to install and nothing collected. Saved has a link that carries a plan to another device, and a card to share with a parent.</p>
     <p class="small" style="max-width:65ch">For two to six students around one device,
-      <a href="https://harmanjohll.github.io/genapp/legacy/pathways-v2/?mode=table">the tabletop game is in an earlier version</a>.</p>
+      <a href="../legacy/pathways-v2/?mode=table">the tabletop game is in an earlier version</a>.</p>
   </details>`;
 }
 

@@ -1,0 +1,146 @@
+/* Design tokens.
+   All identity lives here. A school skin is a change to this file, not a rebuild.
+   Fonts are system stacks on purpose: this app makes zero external network calls. */
+
+:root {
+  /* ink and paper */
+  --ink:        #14181F;
+  --ink-soft:   #39414D;
+  /* Both of these clear 4.5:1 against paper, paper-warm and white.
+     Nothing in this app is decorative text: every muted label is content a
+     student is expected to read. */
+  --ink-mute:   #5A6370;
+  --ink-faint:  #626B78;
+  --paper:      #FBF8F3;
+  --paper-warm: #F5F0E7;
+  --surface:    #FFFFFF;
+  --rule:       #E3DCD0;
+  --rule-soft:  #EFE9DF;
+
+  /* Subject levels.
+     Three hues of deliberately equal weight. Not a traffic light.
+     A level is a level of a subject, not a ranking of a person, and the
+     colour must never imply otherwise. Never reuse these for anything else. */
+  --g1:       #2E7D74;
+  --g1-wash:  rgba(46, 125, 116, 0.10);
+  --g2:       #4A5FA5;
+  --g2-wash:  rgba(74, 95, 165, 0.10);
+  --g3:       #8A4F7D;
+  --g3-wash:  rgba(138, 79, 125, 0.10);
+
+  /* Reach states.
+     Note the absence of red. Nothing in this app is a failure state,
+     so nothing in this app gets a failure colour. */
+  --open:         #2F7D5B;
+  --open-wash:    rgba(47, 125, 91, 0.10);
+  --within:       #8A5F19;
+  --within-wash:  rgba(168, 116, 31, 0.12);
+  --longer:       #33689E;
+  --longer-wash:  rgba(51, 104, 158, 0.10);
+  --other:        #6E5AA0;
+  --other-wash:   rgba(110, 90, 160, 0.10);
+
+  /* The compass.
+     The three ECG questions frame every screen in every mode, and they used to
+     borrow --accent. That was the one genuine muddle in this palette: the same
+     colour said "this is the question you are answering" and "this is the thing
+     you could do next", so neither meaning was reliable. The questions get
+     their own hue and --accent is now reserved for action, nothing else.
+
+     One hue, not three. Measured against every token already here, the only
+     wide gap left in the wheel is the olive band around 95 degrees, 56 from the
+     nearest neighbour. Three questions would mean three near identical greens
+     nobody could tell apart, which is decoration pretending to be information.
+     The three icons already distinguish the questions; the colour says only
+     that all three belong to one frame. 5.7:1 on paper. */
+  --compass:      #4F6B3A;
+  --compass-wash: rgba(79, 107, 58, 0.10);
+
+  /* Signal. One meaning: the thing you could act on next. Nothing decorative,
+     no headings, and since the compass moved off it, nothing structural.
+
+     Three steps, and which one to use is decided by contrast rather than by
+     taste. --accent is 4.0:1 on paper, which clears AA for large text and fails
+     it for small, so it is a fill and a display colour only: the count numeral,
+     the age on a turn, a button's background, a selected border. Any accent
+     coloured WORD at body size takes --accent-dk, which is 5.5:1 on paper and
+     5.5:1 the other way round under paper coloured text. --accent-dkr is the
+     hover for a filled button, so the fill can darken without the label ever
+     dropping below where it started. */
+  --accent:      #C25E3A;
+  --accent-dk:   #A44A2A;
+  --accent-dkr:  #8F4023;
+  --accent-wash: rgba(194, 94, 58, 0.10);
+  /* Green text on the green wash is 4.2:1, which is the one place the reach
+     palette does not carry itself. Same hue, dark enough to read on its own
+     tint. Used for words only; the pips and rules keep --open. */
+  --open-ink:    #276A4C;
+  --flag:        #7D5F2A;
+  --flag-wash:   rgba(138, 106, 47, 0.12);
+
+  /* ribbon */
+  --band-school: #C9BBA6;
+  --band-work:   #A9BFC9;
+
+  /* type */
+  --display: Georgia, 'Iowan Old Style', 'Times New Roman', serif;
+  --body:    system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif;
+  --mono:    ui-monospace, 'SF Mono', Menlo, Consolas, monospace;
+
+  --t-hero:  clamp(2rem, 6.5vw, 3.6rem);
+  --t-h1:    clamp(1.5rem, 4vw, 2.1rem);
+  --t-h2:    clamp(1.15rem, 2.6vw, 1.4rem);
+  --t-h3:    1.02rem;
+  --t-body:  1rem;
+  --t-small: 0.87rem;
+  --t-micro: 0.75rem;
+
+  --lh-hero: 1.08;
+  --lh-h:    1.22;
+  --lh-body: 1.6;
+
+  /* spacing */
+  --s-1: 4px;
+  --s-2: 8px;
+  --s-3: 12px;
+  --s-4: 16px;
+  --s-5: 24px;
+  --s-6: 32px;
+  --s-7: 48px;
+  --s-8: 72px;
+  --s-9: 104px;
+
+  --r-sm: 6px;
+  --r-md: 10px;
+  --r-lg: 16px;
+  --r-pill: 999px;
+
+  /* motion */
+  --ease: cubic-bezier(0.22, 1, 0.36, 1);
+  --dur:  420ms;
+  --dur-fast: 180ms;
+
+  /* layout */
+  --gutter: clamp(16px, 4vw, 40px);
+  --max:    1280px;
+  /* The ribbon sits collapsed by default and expands on tap. Collapsed it was
+     84px of fixed overlay covering up to 84px of real content at every scroll
+     position. The coloured bands are the proportion argument; the labels and
+     markers were annotation, and annotation can wait for a tap. */
+  /* 26 rather than 22, so the collapsed strip is itself a legal tap target at
+     the 24px minimum. The toggle fills it edge to edge. */
+  --ribbon-h:      26px;
+  --ribbon-h-open: 88px;
+  --scroll-pad:    24px;
+
+  --shadow-sm: 0 1px 2px rgba(20, 24, 31, 0.06);
+  --shadow:    0 2px 14px rgba(20, 24, 31, 0.08);
+  --shadow-lg: 0 8px 34px rgba(20, 24, 31, 0.12);
+
+  /* touch */
+  --tap: 44px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  :root { --dur: 0ms; --dur-fast: 0ms; }
+}

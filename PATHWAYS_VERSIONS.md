@@ -2,16 +2,12 @@
 
 The one place Paths version numbers are explained. Everywhere else, including the root README, the app is simply Paths, at genapp/pathways.html; the footer of the app shows the exact build.
 
-## Latest: v7.6, in `pathways/`. Build here.
+## Latest: v7.5, in `pathways/`. Build here.
 
 - Share **genapp/pathways.html**. It forwards to `pathways/`, which always holds the latest.
 - Older versions are frozen in `legacy/`. Do not edit them, except to keep a link working.
 - Before any push: `node pathways/tools/verify.mjs` (every sweep must say PASS).
 - To release: `node pathways/tools/release.mjs x.y` (two numbers, such as 7.5), then add the notes to `pathways/data/version.json` and a line under the version below.
-
-### v7.6 (2026-12-30): new address
-
-The plan card carries the address of this copy, `beattyadmin.github.io/genapp/pathways.html`.
 
 ### v7.5 (2026-11-19): explore, reset, and one app for everyone
 
