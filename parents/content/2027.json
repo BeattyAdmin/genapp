@@ -1810,7 +1810,7 @@
   {
    "title": "Paths",
    "kind": "app",
-   "src": "https://harmanjohll.github.io/genapp/pathways/",
+   "src": "../pathways/",
    "for": "child",
    "note": "Our planning tool for subjects and the roads they open. Try it with your child. It is private: nothing is sent to the school.",
    "label": "Planning tool"
@@ -1926,7 +1926,7 @@
     "* Ask about subjects, not labels. \"Which subject stretched you this week?\" opens more than \"Which group are you in?\"",
     "* Treat a change of level as information, not a verdict. It tells us what fits now.",
     "* Explore the road ahead together in Paths, our planning tool.",
-    "[Open Paths](https://harmanjohll.github.io/genapp/pathways/)"
+    "[Open Paths](../pathways/)"
    ],
    "art": "film:day",
    "ico": "class"
@@ -1964,7 +1964,7 @@
     "* Polytechnic: a net ELR2B2 score of 26 points or better, and the entry requirements of the course.",
     "* Millennia Institute: an L1R4 score of 20 or better, before bonus points.",
     "* ITE: Nitec and Higher Nitec courses, Technical Diplomas and Work Study Diplomas.",
-    "[Explore the routes in Paths](https://harmanjohll.github.io/genapp/pathways/)",
+    "[Explore the routes in Paths](../pathways/)",
     "# The conversation before the choice | chat",
     "1. Enjoyment and usefulness, both | Subjects a child enjoys bring engagement and better results. Useful subjects open doors. Weigh the two together.",
     "2. Look back at lower secondary | Which subjects did your child enjoy, and do well in?",
