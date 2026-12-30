@@ -1,0 +1,3257 @@
+{
+ "meta": {
+  "year": 2027,
+  "build": "1.34",
+  "updated": "2026-12-29",
+  "theme": [
+   "Deepening Connections",
+   "Inspiring Possibilities"
+  ],
+  "school": {
+   "name": "Beatty Secondary School",
+   "address": "1 Toa Payoh North, Singapore 318990",
+   "tel": "6256 9108",
+   "email": "beatty_ss@moe.edu.sg",
+   "socials": [
+    {
+     "name": "Facebook",
+     "url": "https://go.gov.sg/beattyfb"
+    },
+    {
+     "name": "Instagram",
+     "url": "https://go.gov.sg/beattyig"
+    },
+    {
+     "name": "LinkedIn",
+     "url": "https://go.gov.sg/beattyin"
+    }
+   ]
+  },
+  "emergency": "Phones are stowed during the school day. Call the General Office and we will connect you to your child as soon as possible.",
+  "frame": "REACH",
+  "note": "Dates follow the MOE school calendar and the school's own calendar for 2027. If a date changes, it changes here too.",
+  "symbols": [
+   {
+    "name": "The Möbius hive",
+    "text": "One continuous surface, with no inside and no outside. Rising as one hive, every connection runs through the whole of who we are.",
+    "ico": "loop"
+   },
+   {
+    "name": "The seven large bees and four smaller ones",
+    "text": "They mark our 74th year: each Beattyian at work, carrying what we learn from one to another.",
+    "ico": "bee"
+   },
+   {
+    "name": "The stardust and nebulae",
+    "text": "They remind us that we are made of stardust, with all we need already within us; connections spark from within and with others, and new possibilities take shape.",
+    "ico": "star"
+   }
+  ],
+  "emblem": {
+   "image": "media/2027/theme.webp",
+   "alt": "A golden hive made of Möbius strips rising from a nebula, with bees around it, between the words Deepening Connections and Inspiring Possibilities",
+   "animation": "media/2027/theme-animation.html"
+  },
+  "hero": "emblem",
+  "tbc": "(TBC): this date is to be confirmed. We will confirm it at least a week before, or as soon as information is available.",
+  "idea": {
+   "head": "We reach. We do not grasp.",
+   "text": "To grasp is to hold a thing and make it ours. To reach is to stand on firm ground and stretch towards what we do not yet have, and we do it with one another."
+  }
+ },
+ "heart": [
+  {
+   "k": "R",
+   "word": "Root",
+   "q": "What holds you steady?",
+   "term": 1,
+   "lede": "Honour roots us in who we are and where we come from. The hive is our home.",
+   "threads": [
+    {
+     "name": "Know",
+     "head": "Know what you stand for.",
+     "lines": [
+      "Understand our shared values."
+     ],
+     "close": ""
+    },
+    {
+     "name": "Grow",
+     "head": "Grow by working on yourself.",
+     "lines": [
+      "Reflect deeply each day."
+     ],
+     "close": ""
+    },
+    {
+     "name": "Sow",
+     "head": "Sow by looking out for others.",
+     "lines": [
+      "Your family, your friends, the ones next to you."
+     ],
+     "close": ""
+    }
+   ],
+   "value": "Mindfulness",
+   "home": "Tell your child one story from when you were their age. Then ask what they would keep from it, and what they would do differently."
+  },
+  {
+   "k": "E",
+   "word": "Explore",
+   "q": "What are you willing to be a beginner at?",
+   "term": 2,
+   "lede": "Engagement sends us out to explore. The bees fly out to discover.",
+   "threads": [
+    {
+     "name": "Know",
+     "head": "Know what you do not know.",
+     "lines": [
+      "A frog in a well thinks the sky is small. Climb a little, and look again.",
+      "Ask the question you were too shy to ask."
+     ],
+     "close": ""
+    },
+    {
+     "name": "Grow",
+     "head": "Try, fall back, try again.",
+     "lines": [
+      "Everyone who is good at something was once new to it.",
+      "Give it more than one go before you decide it is not for you."
+     ],
+     "close": ""
+    },
+    {
+     "name": "Sow",
+     "head": "Bring back what you find.",
+     "lines": [
+      "The bee flies out, and comes home with something for the hive.",
+      "Teach one person what you have just learnt."
+     ],
+     "close": ""
+    }
+   ],
+   "value": "Adaptability",
+   "home": "Try something together that neither of you is good at: a recipe, a game, a song. Let your child see you get it wrong and try again."
+  },
+  {
+   "k": "A",
+   "word": "Aspire",
+   "q": "What are you reaching for, and who is it making you?",
+   "term": 3,
+   "lede": "Affinity lifts us to aspire, for ourselves and for one another. The stars draw us upward.",
+   "threads": [
+    {
+     "name": "Know",
+     "head": "Know what is worth wanting.",
+     "lines": [
+      "Some goals are ours. Some we borrow from the crowd.",
+      "Ask what you would still want if no one were watching."
+     ],
+     "close": ""
+    },
+    {
+     "name": "Grow",
+     "head": "Practise it today, in one small way.",
+     "lines": [
+      "An archer needs a target, and also a thousand quiet arrows.",
+      "We become what we repeatedly do. Choose one habit, and keep it."
+     ],
+     "close": ""
+    },
+    {
+     "name": "Sow",
+     "head": "Lift someone as you climb.",
+     "lines": [
+      "Tell a friend what you see in them.",
+      "Share your notes, your time, your encouragement."
+     ],
+     "close": ""
+    }
+   ],
+   "value": "Discipline",
+   "home": "Ask your child whom they admire, and what that person does every day to become who they are. Then share someone you admire."
+  },
+  {
+   "k": "C",
+   "word": "Connect",
+   "q": "Who do you see every day, but have not met?",
+   "term": 3,
+   "lede": "Relatedness deepens how we connect. The Möbius strip joins us as one.",
+   "threads": [
+    {
+     "name": "Know",
+     "head": "Learn the name, then the story.",
+     "lines": [
+      "Everyone you pass is carrying a story you have not heard.",
+      "Listen to understand before you reply."
+     ],
+     "close": ""
+    },
+    {
+     "name": "Grow",
+     "head": "Stay when it gets awkward.",
+     "lines": [
+      "Every friendship has a hard conversation in it. Stay for it, with kindness.",
+      "Say sorry when it is yours to say. Say thank you often."
+     ],
+     "close": ""
+    },
+    {
+     "name": "Sow",
+     "head": "Make room for one more.",
+     "lines": [
+      "Look for the person at the edge of the group, and pull up a chair.",
+      "I am because we are."
+     ],
+     "close": ""
+    }
+   ],
+   "value": "Empathy",
+   "home": "Have one meal with every phone away, yours too. Ask about someone in class your child has yet to speak to."
+  },
+  {
+   "k": "H",
+   "word": "Hope",
+   "q": "What will you help make possible?",
+   "term": 4,
+   "lede": "Transformation gives us reason to hope. The nebulae are where new stars are born.",
+   "threads": [
+    {
+     "name": "Know",
+     "head": "Know what matters, whatever the result.",
+     "lines": [
+      "Hope is more than expecting things to go well. It is knowing they are worth doing.",
+      "Your worth is not a grade."
+     ],
+     "close": ""
+    },
+    {
+     "name": "Grow",
+     "head": "Do the next small thing.",
+     "lines": [
+      "One page, one question, one good night of sleep.",
+      "When it feels too big, make it smaller and begin."
+     ],
+     "close": ""
+    },
+    {
+     "name": "Sow",
+     "head": "Start what others will finish.",
+     "lines": [
+      "Plant something whose shade you may never sit in.",
+      "Leave a note, a skill or a kindness for the ones who come after you."
+     ],
+     "close": ""
+    }
+   ],
+   "value": "Resilience",
+   "home": "Tell your child about something you kept doing before you knew it would work out. Then ask what is worth doing this week, whatever the marks say."
+  }
+ ],
+ "dream": [
+  "Discipline",
+  "Resilience",
+  "Empathy",
+  "Adaptability",
+  "Mindfulness"
+ ],
+ "terms": [
+  {
+   "id": 1,
+   "start": "2027-01-04",
+   "end": "2027-03-12",
+   "week1": "2027-01-04",
+   "label": "January to March",
+   "focus": [
+    "R"
+   ],
+   "summary": "We root: knowing what we stand for, working on ourselves, and looking out for others.",
+   "message": [
+    "We warmly welcome our Secondary 1 students and their families to the Beatty family, and welcome back our Secondary 2 to 4/5 students to a new school year.",
+    "Our theme this year is Deepening Connections, Inspiring Possibilities. Across the year we will REACH: to Root, to Explore, to Aspire, to Connect and to Hope. We begin with Root.",
+    "At our first assembly, I will be sharing with our students that it is often the ordinary moments that matter most: a kind word, or a little patience when someone is having a difficult day. We may never find out what these meant to the other person. We do them anyway, and we grow from them, too.",
+    "I am asking three things of our Beattyians. Know what you stand for, and understand our shared values. Grow by working on yourself, and reflect deeply each day. Sow by looking out for others: your family, your friends, the ones next to you.",
+    "I encourage you to continue this conversation at home. Tell your child about your own teenage years, and about someone who helped you then. It may have been a friend who sat with you when you felt left out, a teacher who stayed back to explain something one more time, or a relative who checked in on you when things were difficult. Share what they did, and what it meant to you. Then share a time when you helped someone else, however small it seemed, and what you learnt from it. Our children may be surprised to hear that we needed help, too, and that we grew from giving it.",
+    "As you learn about your child's day, consider asking: \"Who did you notice today?\"",
+    "In the first weeks, I hope that our children will pay considered attention to their routines and habits, in particular their sleep, their allocation of time to various activities, and their engagement at home itself. When they do these well, all else will fall into place.",
+    "Thank you, parents. Keep well, and have a fulfilling year ahead."
+   ],
+   "actions": [
+    {
+     "id": "27t1-letter",
+     "title": "Look out for the Term 1 letter",
+     "body": "The letter with the key dates and arrangements for the year reaches you through Parents Gateway. The dates for the year are already in the Calendar here.",
+     "tag": "Parents Gateway"
+    }
+   ],
+   "home": [
+    {
+     "type": "tunein"
+    },
+    {
+     "type": "study"
+    }
+   ],
+   "ask": [
+    "What holds you steady?",
+    "What is one goal you have set for yourself this year?",
+    "What would a good start look like for you this term?",
+    "Who would you like to get to know better?"
+   ]
+  },
+  {
+   "id": 2,
+   "start": "2027-03-22",
+   "end": "2027-05-28",
+   "week1": "2027-03-22",
+   "label": "March to May",
+   "focus": [
+    "E"
+   ],
+   "summary": "We explore: trying what sparks our curiosity, and sustaining steady effort.",
+   "message": [
+    "Thank you for your partnership through Term 1.",
+    "Term 2 is where consistency counts. The novelty of a new year has passed, and what remains is habit: attending well, managing time, and giving steady effort to learning and to one another.",
+    "I encourage you to keep the conversation going at home. Ask your child what is going well, what is proving difficult, and who they turn to when it is.",
+    "The key dates for this term are in the Calendar, and the details reach you through Parents Gateway."
+   ],
+   "actions": [],
+   "home": [
+    {
+     "type": "sss",
+     "swap": "Replace with constructive thoughts"
+    },
+    {
+     "type": "tunein"
+    },
+    {
+     "type": "study"
+    }
+   ],
+   "ask": [
+    "What are you willing to be a beginner at?",
+    "What is going well for you in school right now?",
+    "What is proving difficult, and who can you turn to?",
+    "How are you planning your time this week?"
+   ]
+  },
+  {
+   "id": 3,
+   "start": "2027-06-28",
+   "end": "2027-09-03",
+   "week1": "2027-06-28",
+   "label": "June to September",
+   "focus": [
+    "A",
+    "C"
+   ],
+   "summary": "We aspire and connect: reaching higher, for ourselves and for one another.",
+   "message": [
+    "Welcome back to Semester 2. I hope the June break gave your family time to rest and to reconnect.",
+    "The second half of the year asks more of our Beattyians. For our graduating students, the national examinations draw near. For every student, it is a time to stretch beyond what is familiar: in learning, in friendships, and in service to others.",
+    "At home, the simple things carry the most weight: enough sleep, sensible habits with devices, and a listening ear at the end of the day.",
+    "We walk this stretch with you."
+   ],
+   "actions": [],
+   "home": [
+    {
+     "type": "sss",
+     "swap": "Choose a better response"
+    },
+    {
+     "type": "tunein"
+    },
+    {
+     "type": "study"
+    }
+   ],
+   "ask": [
+    "What are you reaching for, and who is it making you?",
+    "Who do you see every day, but have not met?",
+    "What would you like to do better in the second half of the year?",
+    "Who did you help this week, and who helped you?",
+    "What are you looking forward to?"
+   ]
+  },
+  {
+   "id": 4,
+   "start": "2027-09-13",
+   "end": "2027-11-19",
+   "week1": "2027-09-13",
+   "label": "September to November",
+   "focus": [
+    "H"
+   ],
+   "summary": "We hope: finishing well, with honest effort, calm, and care for one another.",
+   "message": [
+    "We enter the final term of the year. Let us finish well.",
+    "Assessments matter, and so does how our Beattyians carry themselves through them: with honest effort, with calm, and with care for one another. Please help your child keep a steady routine, and remind them that their worth is not a grade.",
+    "This is also a season to look back. Ask your child how they have grown since January, and what they would like to carry into the next year.",
+    "Thank you for partnering us through 2027."
+   ],
+   "actions": [],
+   "home": [
+    {
+     "type": "tunein"
+    }
+   ],
+   "ask": [
+    "What will you help make possible?",
+    "What is one way you have grown since January?",
+    "How are you feeling about the assessments ahead, and what helps you stay calm?",
+    "What will you carry into next year?"
+   ]
+  }
+ ],
+ "events": [
+  {
+   "d": "2027-01-01",
+   "t": "New Year's Day (public holiday)",
+   "c": "holiday",
+   "n": "Public holiday. There is no school."
+  },
+  {
+   "d": "2027-01-04",
+   "t": "First day of the school year",
+   "c": "event",
+   "n": "Dismissal is at 1.45pm for every level. The first week, day by day, is the next date below."
+  },
+  {
+   "d": "2027-01-04",
+   "e": "2027-01-07",
+   "t": "The first week, day by day",
+   "c": "event",
+   "n": "When your child is dismissed each day. Open a day to see what it holds.",
+   "plan": [
+    {
+     "d": "2027-01-04",
+     "rows": [
+      {
+       "lv": [
+        1
+       ],
+       "do": [
+        "Principal's Address",
+        "Orientation"
+       ],
+       "end": "13:45"
+      },
+      {
+       "lv": [
+        2
+       ],
+       "do": [
+        "Principal's Address",
+        "ICT Briefing",
+        "Values in Action",
+        "Form Class Time"
+       ],
+       "end": "13:45"
+      },
+      {
+       "lv": [
+        3
+       ],
+       "do": [
+        "Principal's Address",
+        "Tuning in and Journalling",
+        "ICT Briefing",
+        "Values in Action",
+        "Form Class Time"
+       ],
+       "end": "13:45"
+      },
+      {
+       "lv": [
+        4,
+        5
+       ],
+       "do": [
+        "Principal's Address",
+        "Education and Career Guidance (ECG) Programme",
+        "ICT Briefing",
+        "Values in Action"
+       ],
+       "end": "13:45"
+      }
+     ]
+    },
+    {
+     "d": "2027-01-05",
+     "rows": [
+      {
+       "lv": [
+        1
+       ],
+       "do": [
+        "Orientation"
+       ],
+       "end": "15:00"
+      },
+      {
+       "lv": [
+        2
+       ],
+       "do": [
+        "Learning Practice and GROW",
+        "Tuning in and Journalling"
+       ],
+       "end": "13:45"
+      },
+      {
+       "lv": [
+        3
+       ],
+       "do": [
+        "Learning Practice and GROW",
+        "Concept Mapping Workshop",
+        "Student Leadership Briefing"
+       ],
+       "end": "13:45"
+      },
+      {
+       "lv": [
+        4,
+        5
+       ],
+       "do": [
+        "Learning Practice and GROW",
+        "Mind Mapping Workshop",
+        "Tuning in and GROW",
+        "LEAPS Briefing",
+        "Form Class Time"
+       ],
+       "end": "13:45"
+      }
+     ]
+    },
+    {
+     "d": "2027-01-06",
+     "rows": [
+      {
+       "lv": [
+        1
+       ],
+       "do": [
+        "Orientation"
+       ],
+       "end": "17:00"
+      },
+      {
+       "lv": [
+        2
+       ],
+       "do": [
+        "Learning Journey to Punggol Eco Town"
+       ],
+       "end": "12:35"
+      },
+      {
+       "lv": [
+        3
+       ],
+       "do": [
+        "Level Workshop"
+       ],
+       "end": "13:45"
+      },
+      {
+       "lv": [
+        4,
+        5
+       ],
+       "do": [
+        "Level Workshop"
+       ],
+       "end": "13:45"
+      }
+     ]
+    },
+    {
+     "d": "2027-01-07",
+     "rows": [
+      {
+       "lv": [
+        1
+       ],
+       "do": [
+        "Full SBB Briefing",
+        "Learning Practice and GROW",
+        "Embracing Inclusivity",
+        "Note Making Workshop",
+        "Movie Screening"
+       ],
+       "end": "14:20"
+      },
+      {
+       "lv": [
+        2
+       ],
+       "do": [
+        "Note Making Workshop",
+        "NEXUS@BTY: Pathways with Purpose",
+        "Movie Screening"
+       ],
+       "end": "14:20"
+      },
+      {
+       "lv": [
+        3
+       ],
+       "do": [
+        "NEXUS@BTY Conference",
+        "Movie Screening"
+       ],
+       "end": "14:20"
+      },
+      {
+       "lv": [
+        4,
+        5
+       ],
+       "who": "Sec 4/5, G3 and G2 students",
+       "do": [
+        "NEXUS@BTY Conference",
+        "Education and Career Guidance (ECG) Learning Journey"
+       ],
+       "when": "Various timings"
+      },
+      {
+       "lv": [
+        4
+       ],
+       "who": "Sec 4, G1 students",
+       "do": [
+        "NEXUS@BTY Conference",
+        "Movie Screening"
+       ],
+       "end": "12:35"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "d": "2027-01-07",
+   "t": "NEXUS@BTY Conference",
+   "c": "learning",
+   "lv": [
+    3,
+    4,
+    5
+   ],
+   "n": "Our students present the work they did for NX301 and NX302 last year."
+  },
+  {
+   "d": "2027-01-07",
+   "t": "Polytechnic open house visits",
+   "c": "learning",
+   "lv": [
+    4,
+    5
+   ],
+   "tm": "14:00",
+   "te": "18:00",
+   "n": "For Sec 4/5 students."
+  },
+  {
+   "d": "2027-01-13",
+   "t": "GCE O Level results",
+   "c": "exam",
+   "tbc": true,
+   "n": "In the afternoon. For the 2026 graduating students."
+  },
+  {
+   "d": "2027-01-15",
+   "t": "Sec 1 Parent Engagement Session",
+   "c": "parents",
+   "lv": [
+    1
+   ],
+   "tm": "17:00",
+   "te": "20:00",
+   "n": "Details reach you through Parents Gateway nearer the date."
+  },
+  {
+   "d": "2027-01-27",
+   "t": "Experience ITE visit, Sec 3 G2",
+   "c": "learning",
+   "lv": [
+    3
+   ],
+   "tm": "08:00",
+   "te": "16:30"
+  },
+  {
+   "d": "2027-01-27",
+   "t": "Home Based Learning Day 1",
+   "c": "hbl"
+  },
+  {
+   "d": "2027-01-29",
+   "t": "Sec 3 Parent Teacher Meeting",
+   "c": "parents",
+   "lv": [
+    3
+   ],
+   "tm": "17:30",
+   "te": "20:30",
+   "n": "Details reach you through Parents Gateway nearer the date."
+  },
+  {
+   "d": "2027-02-05",
+   "t": "Chinese New Year celebrations",
+   "c": "event",
+   "n": "Details reach you through Parents Gateway nearer the date."
+  },
+  {
+   "d": "2027-02-06",
+   "e": "2027-02-08",
+   "t": "Chinese New Year (public holiday)",
+   "c": "holiday",
+   "n": "Monday 8 February is also a public holiday, as the second day falls on a Sunday."
+  },
+  {
+   "d": "2027-02-09",
+   "t": "Chinese New Year (school holiday)",
+   "c": "holiday",
+   "n": "A day off in lieu for schools. The General Office is closed."
+  },
+  {
+   "d": "2027-02-11",
+   "t": "Timetable swap",
+   "c": "admin",
+   "n": "Odd week Monday timetable."
+  },
+  {
+   "d": "2027-02-12",
+   "t": "Timetable swap",
+   "c": "admin",
+   "n": "Odd week Friday timetable."
+  },
+  {
+   "d": "2027-02-15",
+   "e": "2027-02-26",
+   "t": "Mother Tongue Fortnight",
+   "c": "learning"
+  },
+  {
+   "d": "2027-02-19",
+   "t": "Sec 2 Parent Engagement Session",
+   "c": "parents",
+   "lv": [
+    2
+   ],
+   "tm": "18:00",
+   "te": "20:00",
+   "n": "Details reach you through Parents Gateway nearer the date."
+  },
+  {
+   "d": "2027-02-20",
+   "t": "Founders' Day celebration",
+   "c": "event",
+   "n": "Held in person, on a Saturday. Details reach you through Parents Gateway nearer the date."
+  },
+  {
+   "d": "2027-02-26",
+   "t": "Home Based Learning Day 2",
+   "c": "hbl"
+  },
+  {
+   "d": "2027-03-05",
+   "t": "Sec 4/5 Parent Teacher Meeting",
+   "c": "parents",
+   "lv": [
+    4,
+    5
+   ],
+   "tm": "17:30",
+   "te": "20:30",
+   "n": "Details reach you through Parents Gateway nearer the date."
+  },
+  {
+   "d": "2027-03-09",
+   "t": "Home Based Learning Day 3",
+   "c": "hbl"
+  },
+  {
+   "d": "2027-03-10",
+   "t": "Hari Raya Puasa (public holiday)",
+   "c": "holiday",
+   "n": "Public holiday. There is no school."
+  },
+  {
+   "d": "2027-03-11",
+   "t": "Learning devices (PLD) reach Sec 1 students",
+   "c": "learning",
+   "lv": [
+    1
+   ],
+   "n": "Details reach you through Parents Gateway nearer the date."
+  },
+  {
+   "d": "2027-03-12",
+   "t": "Last day of Term 1",
+   "c": "event",
+   "n": "From the MOE school calendar."
+  },
+  {
+   "d": "2027-03-13",
+   "e": "2027-03-21",
+   "t": "March school holidays",
+   "c": "holiday",
+   "n": "From the MOE school calendar."
+  },
+  {
+   "d": "2027-03-22",
+   "t": "Term 2 begins",
+   "c": "event",
+   "n": "From the MOE school calendar."
+  },
+  {
+   "d": "2027-03-22",
+   "e": "2027-03-25",
+   "t": "Level Activities Week",
+   "c": "learning",
+   "n": "Each level has its own programme. Details reach you through Parents Gateway nearer the date."
+  },
+  {
+   "d": "2027-03-26",
+   "t": "Good Friday (public holiday)",
+   "c": "holiday",
+   "n": "Public holiday. There is no school."
+  },
+  {
+   "d": "2027-04-02",
+   "e": "2027-04-03",
+   "t": "Unity Camp and Parade",
+   "c": "event",
+   "tbc": true,
+   "n": "Details reach you through Parents Gateway nearer the date."
+  },
+  {
+   "d": "2027-04-13",
+   "t": "Early Admissions Exercise (EAE) workshop",
+   "c": "learning",
+   "lv": [
+    4,
+    5
+   ],
+   "tm": "14:00",
+   "te": "16:00",
+   "n": "For Sec 4 G3 and Sec 5 students."
+  },
+  {
+   "d": "2027-04-13",
+   "t": "Home Based Learning Day 4",
+   "c": "hbl"
+  },
+  {
+   "d": "2027-04-23",
+   "t": "Beatty Mass Run",
+   "c": "event"
+  },
+  {
+   "d": "2027-04-30",
+   "t": "Annual Awards Day",
+   "c": "event",
+   "n": "This is also Home Based Learning Day 5. Details reach you through Parents Gateway nearer the date."
+  },
+  {
+   "d": "2027-04-30",
+   "t": "Home Based Learning Day 5",
+   "c": "hbl",
+   "n": "Annual Awards Day is on the same day."
+  },
+  {
+   "d": "2027-04-30",
+   "t": "Last day of CCA for graduating students",
+   "c": "admin",
+   "lv": [
+    4,
+    5
+   ]
+  },
+  {
+   "d": "2027-05-01",
+   "t": "Labour Day (public holiday)",
+   "c": "holiday",
+   "n": "Public holiday. There is no school."
+  },
+  {
+   "d": "2027-05-03",
+   "t": "Labour Day (school holiday)",
+   "c": "holiday",
+   "n": "A day off in lieu for schools. The General Office is closed."
+  },
+  {
+   "d": "2027-05-04",
+   "t": "Home Based Learning Day 6",
+   "c": "hbl"
+  },
+  {
+   "d": "2027-05-04",
+   "t": "Learning device training for Sec 1",
+   "c": "learning",
+   "lv": [
+    1
+   ],
+   "n": "An online session."
+  },
+  {
+   "d": "2027-05-12",
+   "t": "Sec 3 NRIC registration",
+   "c": "learning",
+   "lv": [
+    3
+   ],
+   "tm": "13:00",
+   "te": "16:00",
+   "n": "Details reach you through Parents Gateway nearer the date."
+  },
+  {
+   "d": "2027-05-12",
+   "e": "2027-05-21",
+   "t": "Sec 1 and 2 health screening",
+   "c": "learning",
+   "lv": [
+    1,
+    2
+   ],
+   "n": "On 12 to 14, 18, 19 and 21 May. Details reach you through Parents Gateway nearer the date."
+  },
+  {
+   "d": "2027-05-17",
+   "t": "Hari Raya Haji (public holiday)",
+   "c": "holiday",
+   "n": "Public holiday. There is no school."
+  },
+  {
+   "d": "2027-05-20",
+   "t": "Vesak Day (public holiday)",
+   "c": "holiday",
+   "n": "Public holiday. There is no school."
+  },
+  {
+   "d": "2027-05-24",
+   "e": "2027-05-28",
+   "t": "Level Activities Week",
+   "c": "learning",
+   "n": "Each level has its own programme. Details reach you through Parents Gateway nearer the date."
+  },
+  {
+   "d": "2027-05-24",
+   "e": "2027-05-28",
+   "t": "Sec 3 OBS",
+   "c": "learning",
+   "lv": [
+    3
+   ],
+   "n": "Details reach you through Parents Gateway nearer the date."
+  },
+  {
+   "d": "2027-05-28",
+   "t": "Last day of Term 2",
+   "c": "event",
+   "n": "From the MOE school calendar."
+  },
+  {
+   "d": "2027-05-28",
+   "t": "Parent Teacher Meeting",
+   "c": "parents",
+   "n": "Come and speak with your child's Form Teachers about progress in school. Details reach you through Parents Gateway nearer the date."
+  },
+  {
+   "d": "2027-05-29",
+   "e": "2027-06-27",
+   "t": "June school holidays",
+   "c": "holiday",
+   "n": "From the MOE school calendar."
+  },
+  {
+   "d": "2027-05-31",
+   "e": "2027-06-03",
+   "t": "Sec 4/5 academic support",
+   "c": "learning",
+   "lv": [
+    4,
+    5
+   ],
+   "n": "During the June holidays."
+  },
+  {
+   "d": "2027-05-31",
+   "e": "2027-06-04",
+   "t": "NEXUS@BTY trip to Bali",
+   "c": "learning",
+   "n": "For students who have been selected."
+  },
+  {
+   "d": "2027-06-17",
+   "e": "2027-06-26",
+   "t": "NEXUS@BTY trip to New Zealand",
+   "c": "learning",
+   "n": "For students who have been selected."
+  },
+  {
+   "d": "2027-06-22",
+   "e": "2027-06-23",
+   "t": "Sec 4/5 academic support",
+   "c": "learning",
+   "lv": [
+    4,
+    5
+   ],
+   "n": "During the June holidays."
+  },
+  {
+   "d": "2027-06-28",
+   "t": "Term 3 begins",
+   "c": "event",
+   "n": "From the MOE school calendar."
+  },
+  {
+   "d": "2027-06-29",
+   "e": "2027-06-30",
+   "t": "Sec 2 HPV vaccination",
+   "c": "learning",
+   "lv": [
+    2
+   ],
+   "n": "Details reach you through Parents Gateway nearer the date."
+  },
+  {
+   "d": "2027-07-02",
+   "t": "Beatty Sports Carnival",
+   "c": "event"
+  },
+  {
+   "d": "2027-07-04",
+   "t": "Youth Day",
+   "c": "holiday",
+   "n": "Youth Day falls on a Sunday. Monday 5 July is the school holiday."
+  },
+  {
+   "d": "2027-07-05",
+   "t": "Youth Day (school holiday)",
+   "c": "holiday",
+   "n": "There is no school."
+  },
+  {
+   "d": "2027-07-12",
+   "e": "2027-07-16",
+   "t": "SEC English and Mother Tongue oral examinations",
+   "c": "exam",
+   "lv": [
+    4,
+    5
+   ],
+   "n": "In the afternoon on 12 and 16 July, and through the day on 13 to 15 July. Refer to the examination schedule for each paper."
+  },
+  {
+   "d": "2027-07-13",
+   "t": "Experience ITE visit, Sec 2 G1",
+   "c": "learning",
+   "lv": [
+    2
+   ],
+   "tm": "08:00",
+   "te": "16:30"
+  },
+  {
+   "d": "2027-07-13",
+   "t": "Home Based Learning Day 7",
+   "c": "hbl",
+   "n": "During the SEC oral examinations."
+  },
+  {
+   "d": "2027-07-14",
+   "t": "Home Based Learning Day 8",
+   "c": "hbl",
+   "n": "During the SEC oral examinations."
+  },
+  {
+   "d": "2027-07-15",
+   "t": "Home Based Learning Day 9",
+   "c": "hbl",
+   "n": "During the SEC oral examinations."
+  },
+  {
+   "d": "2027-07-22",
+   "t": "Sec 2 Mother Tongue oral examination",
+   "c": "exam",
+   "lv": [
+    2
+   ],
+   "tm": "15:00",
+   "te": "18:30",
+   "n": "G3 Higher Mother Tongue and G2 Mother Tongue."
+  },
+  {
+   "d": "2027-07-28",
+   "e": "2027-07-29",
+   "t": "Preliminary Examination, English and Mother Tongue",
+   "c": "exam",
+   "lv": [
+    4,
+    5
+   ],
+   "n": "Refer to the examination schedule for each paper."
+  },
+  {
+   "d": "2027-08-06",
+   "t": "National Day celebrations",
+   "c": "event",
+   "n": "Details reach you through Parents Gateway nearer the date."
+  },
+  {
+   "d": "2027-08-09",
+   "t": "National Day (public holiday)",
+   "c": "holiday",
+   "n": "Public holiday. There is no school."
+  },
+  {
+   "d": "2027-08-10",
+   "t": "Day after National Day (school holiday)",
+   "c": "holiday",
+   "n": "There is no school."
+  },
+  {
+   "d": "2027-08-12",
+   "e": "2027-08-23",
+   "t": "Preliminary Examination",
+   "c": "exam",
+   "lv": [
+    4,
+    5
+   ],
+   "n": "Refer to the examination schedule for each paper."
+  },
+  {
+   "d": "2027-08-24",
+   "t": "Sec 1 English oral examination, G3",
+   "c": "exam",
+   "lv": [
+    1
+   ],
+   "tm": "15:00",
+   "te": "18:00"
+  },
+  {
+   "d": "2027-08-30",
+   "t": "CCA stand down for Sec 1 to 3",
+   "c": "admin",
+   "lv": [
+    1,
+    2,
+    3
+   ]
+  },
+  {
+   "d": "2027-09-01",
+   "t": "Home Based Learning Day 10",
+   "c": "hbl"
+  },
+  {
+   "d": "2027-09-02",
+   "t": "Teachers' Day celebrations",
+   "c": "event",
+   "n": "Details reach you through Parents Gateway nearer the date."
+  },
+  {
+   "d": "2027-09-03",
+   "t": "Teachers' Day (school holiday)",
+   "c": "holiday",
+   "n": "There is no school. Term 3 ends on this day in the MOE school calendar."
+  },
+  {
+   "d": "2027-09-04",
+   "e": "2027-09-12",
+   "t": "September school holidays",
+   "c": "holiday",
+   "n": "From the MOE school calendar."
+  },
+  {
+   "d": "2027-09-06",
+   "e": "2027-09-08",
+   "t": "Science practicals and academic support",
+   "c": "learning",
+   "lv": [
+    4,
+    5
+   ],
+   "n": "During the September holidays. G3 Science practicals, and support for English and Mother Tongue."
+  },
+  {
+   "d": "2027-09-13",
+   "t": "Term 4 begins",
+   "c": "event",
+   "n": "From the MOE school calendar."
+  },
+  {
+   "d": "2027-09-14",
+   "t": "Home Based Learning Day 11",
+   "c": "hbl",
+   "lv": [
+    4,
+    5
+   ],
+   "n": "For Sec 4/5 only."
+  },
+  {
+   "d": "2027-09-14",
+   "t": "Sec 1 English oral examination, G1, G2 and G3",
+   "c": "exam",
+   "lv": [
+    1
+   ],
+   "tm": "15:00",
+   "te": "17:30"
+  },
+  {
+   "d": "2027-09-15",
+   "e": "2027-09-16",
+   "t": "Early dismissal at 12.00pm",
+   "c": "admin",
+   "lv": [
+    1,
+    2,
+    3
+   ],
+   "tbc": true,
+   "n": "Sec 4/5 sit for their SEC papers in the afternoon. The time depends on when the paper starts."
+  },
+  {
+   "d": "2027-09-15",
+   "e": "2027-09-16",
+   "t": "SEC English and Mother Tongue written papers",
+   "c": "exam",
+   "lv": [
+    4,
+    5
+   ],
+   "n": "In the afternoon. Refer to the examination schedule for each paper."
+  },
+  {
+   "d": "2027-09-20",
+   "e": "2027-09-21",
+   "t": "Early dismissal at 12.35pm",
+   "c": "admin",
+   "lv": [
+    1,
+    2,
+    3
+   ],
+   "n": "Sec 4/5 sit for their SEC papers in the afternoon."
+  },
+  {
+   "d": "2027-09-20",
+   "e": "2027-09-21",
+   "t": "SEC English and Mother Tongue Listening Comprehension",
+   "c": "exam",
+   "lv": [
+    4,
+    5
+   ],
+   "n": "In the afternoon. Refer to the examination schedule for each paper."
+  },
+  {
+   "d": "2027-09-21",
+   "t": "Timetable swap",
+   "c": "admin",
+   "n": "Even week Friday timetable."
+  },
+  {
+   "d": "2027-09-29",
+   "t": "Home Based Learning Day 12",
+   "c": "hbl"
+  },
+  {
+   "d": "2027-09-29",
+   "e": "2027-10-12",
+   "t": "SEC practical examinations",
+   "c": "exam",
+   "lv": [
+    4,
+    5
+   ],
+   "n": "G3 Chemistry on 29 September, G3 Physics on 4 October, G1 Computing on 6 October, G3 Science (Combined) on 7 October, G3 Computing on 11 October and G3 Biology on 12 October. Refer to the examination schedule for each paper."
+  },
+  {
+   "d": "2027-09-30",
+   "e": "2027-10-12",
+   "t": "End of Year Examinations",
+   "c": "exam",
+   "lv": [
+    1,
+    2,
+    3
+   ],
+   "n": "Refer to the examination schedule for each paper."
+  },
+  {
+   "d": "2027-10-01",
+   "t": "Graduation Day",
+   "c": "event",
+   "lv": [
+    4,
+    5
+   ],
+   "tm": "10:30",
+   "te": "12:30",
+   "n": "For our Sec 4/5 students. Details reach you through Parents Gateway nearer the date."
+  },
+  {
+   "d": "2027-10-04",
+   "e": "2027-10-08",
+   "t": "Blocked Consultations",
+   "c": "learning",
+   "lv": [
+    4,
+    5
+   ],
+   "n": "Sec 4/5 students meet their teachers for consultations."
+  },
+  {
+   "d": "2027-10-13",
+   "t": "Marking Day (students stay home)",
+   "c": "admin",
+   "off": true,
+   "n": "Students do not report to school."
+  },
+  {
+   "d": "2027-10-14",
+   "e": "2027-10-21",
+   "t": "End of Year Examination review",
+   "c": "learning",
+   "lv": [
+    1,
+    2,
+    3
+   ],
+   "n": "Students go through their examination papers in class. Lessons end by 1.10pm."
+  },
+  {
+   "d": "2027-10-18",
+   "e": "2027-11-11",
+   "t": "SEC written examinations",
+   "c": "exam",
+   "lv": [
+    4,
+    5
+   ],
+   "n": "There is no paper on 5 November. Refer to the examination schedule for each paper."
+  },
+  {
+   "d": "2027-10-22",
+   "t": "Promotion Day (students stay home)",
+   "c": "admin",
+   "off": true,
+   "n": "Students do not report to school. Sec 4/5 students with an SEC paper that day still report for it."
+  },
+  {
+   "d": "2027-10-25",
+   "e": "2027-10-29",
+   "t": "Level Activities Week",
+   "c": "learning",
+   "n": "Each level has its own programme. Details reach you through Parents Gateway nearer the date."
+  },
+  {
+   "d": "2027-10-27",
+   "t": "Beatty Recognition Day",
+   "c": "event",
+   "n": "Details reach you through Parents Gateway nearer the date."
+  },
+  {
+   "d": "2027-10-28",
+   "t": "Deepavali (public holiday)",
+   "c": "holiday",
+   "n": "Public holiday. There is no school."
+  },
+  {
+   "d": "2027-10-29",
+   "t": "Last day of the school year",
+   "c": "event",
+   "n": "Lessons for the year end on this day.",
+   "foot": "After 29 October, programmes such as international exchanges, workshops and CCAs run through to 19 November."
+  },
+  {
+   "d": "2027-10-29",
+   "t": "Parent Teacher Meeting",
+   "c": "parents",
+   "n": "Come and speak with your child's Form Teachers about progress in school. Details reach you through Parents Gateway nearer the date."
+  },
+  {
+   "d": "2027-11-01",
+   "e": "2027-11-05",
+   "t": "Full SBB Bridging for Sec 1 and 2",
+   "c": "learning",
+   "lv": [
+    1,
+    2
+   ]
+  },
+  {
+   "d": "2027-11-01",
+   "e": "2027-11-05",
+   "t": "Social Emotional Learning for Sec 1 to 3",
+   "c": "learning",
+   "lv": [
+    1,
+    2,
+    3
+   ]
+  },
+  {
+   "d": "2027-11-01",
+   "e": "2027-11-08",
+   "t": "Sec 3 Headstart Programme",
+   "c": "learning",
+   "lv": [
+    3
+   ],
+   "n": "For various subjects."
+  },
+  {
+   "d": "2027-11-09",
+   "e": "2027-11-15",
+   "t": "NEXUS@BTY overseas trips",
+   "c": "learning",
+   "n": "For students who have been selected."
+  },
+  {
+   "d": "2027-11-12",
+   "t": "Prom Night",
+   "c": "event",
+   "lv": [
+    4,
+    5
+   ],
+   "n": "For our graduating students. Details reach you through Parents Gateway nearer the date."
+  },
+  {
+   "d": "2027-11-20",
+   "t": "Beatty Open House",
+   "c": "parents",
+   "n": "Details reach you through Parents Gateway nearer the date."
+  },
+  {
+   "d": "2027-11-20",
+   "e": "2027-12-31",
+   "t": "Year end school holidays",
+   "c": "holiday",
+   "n": "From the MOE school calendar."
+  },
+  {
+   "d": "2027-12-15",
+   "t": "Secondary 1 posting results",
+   "c": "parents",
+   "tbc": true,
+   "n": "For Primary 6 students entering secondary school."
+  },
+  {
+   "d": "2027-12-25",
+   "t": "Christmas Day (public holiday)",
+   "c": "holiday",
+   "n": "Public holiday. There is no school."
+  },
+  {
+   "d": "2027-12-27",
+   "t": "Christmas Day (school holiday)",
+   "c": "holiday",
+   "n": "A day off in lieu for schools. The General Office is closed."
+  }
+ ],
+ "groups": [
+  {
+   "name": "Talking with the school",
+   "ico": "chat",
+   "note": "Teachers, consent, calendar"
+  },
+  {
+   "name": "Attendance and school hours",
+   "ico": "clock",
+   "note": "Absence, visiting, phones, lockers, attire"
+  },
+  {
+   "name": "Getting to school",
+   "ico": "pin",
+   "note": "Gates, car decal, cycling, road safety"
+  },
+  {
+   "name": "Learning and examinations",
+   "ico": "book",
+   "note": "Progress reports, home based learning, honesty"
+  },
+  {
+   "name": "Learning devices",
+   "ico": "tablet",
+   "note": "Buying with Edusave, after school settings"
+  },
+  {
+   "name": "Character and conduct",
+   "ico": "heart",
+   "note": "DREAM, hurtful behaviour, vaping"
+  },
+  {
+   "name": "Money and insurance",
+   "ico": "coin",
+   "note": "School Bill, canteen, claims"
+  }
+ ],
+ "tasks": [
+  {
+   "id": "absence",
+   "q": "Report my child's absence",
+   "where": "Parents Gateway",
+   "a": "Attendance in school is compulsory, and every absence needs a valid reason; one without is considered truancy. Up to 5 parent's letters are accepted each semester, each excusing one day.",
+   "keys": "absent sick unwell fever flu mc medical certificate leave truancy letter absence late",
+   "steps": [
+    "Parents Gateway | Open the app | Open the Parents Gateway app.",
+    "Parents Gateway | Student Absence | Choose Student Absence.",
+    "Parents Gateway | Give the reason | Give the reason for the absence.",
+    "Parents Gateway | Attach the certificate or letter | Attach the medical certificate or your letter."
+   ],
+   "done": "Every absence needs a valid reason. Up to 5 parent's letters are accepted each semester, each excusing one day.",
+   "g": "Attendance and school hours"
+  },
+  {
+   "id": "urgent",
+   "q": "Reach my child urgently during school hours",
+   "where": "General Office, 6256 9108",
+   "a": "Phones are stowed in lockers through the school day. Call the General Office on 6256 9108 and we will connect you to your child as soon as possible.",
+   "tel": "62569108",
+   "keys": "emergency call phone contact urgent",
+   "g": "Attendance and school hours"
+  },
+  {
+   "id": "teacher",
+   "q": "Speak to a teacher about my child",
+   "where": "Email, from the school website",
+   "a": "Email addresses of your child's teachers, Assistant Year Head and Year Head are on the school website. Please email the relevant person with your query. For anything else, the General Office will point you the right way.",
+   "keys": "form teacher year head email contact query concern subject",
+   "g": "Talking with the school",
+   "film": "speak"
+  },
+  {
+   "id": "consent",
+   "q": "Give consent or acknowledge a letter",
+   "where": "Parents Gateway",
+   "a": "Letters, announcements, notifications and consent forms all come through Parents Gateway, and your replies go through it. This site holds the reference.",
+   "keys": "consent form acknowledge reply pg parents gateway app channel",
+   "steps": [
+    "Parents Gateway | A letter arrives | Letters, announcements and consent forms all arrive in Parents Gateway.",
+    "Parents Gateway | See what it asks | Some need your acknowledgement, and some need a response.",
+    "Parents Gateway | Reply there | Acknowledge or respond in Parents Gateway."
+   ],
+   "done": "Your reply goes through Parents Gateway. This site keeps the reference, to look up later.",
+   "g": "Talking with the school"
+  },
+  {
+   "id": "hurt",
+   "q": "Report hurtful behaviour or bullying",
+   "where": "Online incident reporting form",
+   "a": "We must learn to support, help and elevate one another. Unkind or hurtful behaviour, in person or online, is not acceptable, and bullying, the repeated and persistent intent to hurt, will not be tolerated. Anyone affected can speak up confidentially through the school's online incident reporting form. You can also email your child's Form Teacher or Year Head. Behavioural expectations are in the Student Handbook on our website.",
+   "keys": "bully bullying hurt unkind cyber report incident",
+   "g": "Character and conduct",
+   "film": "hurt"
+  },
+  {
+   "id": "dma",
+   "q": "Change the after school settings on my child's learning device",
+   "where": "Option Form, with Singpass",
+   "a": "The Device Management Application keeps the learning device safer, and you choose among the options for after school use. Changes take effect at the end of the first week of a new school term, and you will be told the outcome through Parents Gateway. The default sleep hours start at 10.30pm, to help students manage device use before bedtime and sleep earlier.",
+   "keys": "dma pld device ipad laptop sleep hours restrictions option form",
+   "steps": [
+    "Parents Gateway | Open the Term 1 letter | Open the Term 1 letter on Parents Gateway.",
+    "Option Form | Follow the link | Follow its link to the Device Management Application Option Form.",
+    "Singpass | Log in with Singpass | Log in with your Singpass.",
+    "Option Form | Choose an option | Choose the Default Option, Option A or Option B, and submit."
+   ],
+   "done": "Changes take effect at the end of the first week of a new school term, and you will be told the outcome through Parents Gateway.",
+   "g": "Learning devices"
+  },
+  {
+   "id": "pld",
+   "q": "Buy the learning device with Edusave (Sec 1)",
+   "where": "Parents Gateway",
+   "a": "Every secondary student owns a school prescribed Personal Learning Device, under the National Digital Literacy Programme. Sec 2 to 4/5 students already have theirs. Without Singpass, ask your child's Form Teacher for a hardcopy form.",
+   "keys": "pld device purchase edusave standing order singpass ndlp ipad laptop",
+   "steps": [
+    "Parents Gateway | Look for the notification | Parents of Sec 1 and newly admitted students receive a Parents Gateway notification.",
+    "Parents Gateway | Indicate your intent | Indicate your intent to purchase the device.",
+    "Standing Order Form | Question 7, for Edusave | To pay with your child's Edusave, complete Question 7 of the Standing Order Form.",
+    "Singpass | Log in with Singpass | The form needs Singpass."
+   ],
+   "done": "No Singpass? Ask your child's Form Teacher for a hardcopy form.",
+   "g": "Learning devices"
+  },
+  {
+   "id": "decal",
+   "q": "Drive my child into school",
+   "where": "Car decal application",
+   "a": "The decal is not transferable and is not a parking label. Observe speed limits, follow the traffic marshals, avoid unnecessary honking, and use the designated points. At dismissal, please pick your child up at Blk 200 for their safety.",
+   "keys": "car decal drive drop off pick up parking gate",
+   "steps": [
+    "Parents Gateway | Open the Term 1 letter | Open the Term 1 letter on Parents Gateway.",
+    "Car decal application | Apply through the link | Apply through its car decal link.",
+    "School gate | Drive in with the decal | Only vehicles with the current Beatty Secondary car decal are allowed into the school."
+   ],
+   "done": "The decal is not transferable and is not a parking label. At dismissal, please pick your child up at Blk 200.",
+   "g": "Getting to school"
+  },
+  {
+   "id": "cycle",
+   "q": "Let my child cycle to school",
+   "where": "General Office",
+   "a": "The school does not encourage cycling to school. If your child intends to cycle, they must wear a helmet, be competent in safe cycling and know the cycling rules. Collect the Parent's Acknowledgement Form from the General Office and submit it by 31 January.",
+   "keys": "bicycle bike cycle helmet",
+   "g": "Getting to school"
+  },
+  {
+   "id": "visit",
+   "q": "Visit the school",
+   "where": "Main gate, then General Office",
+   "a": "During school hours, enter only by the main gate. Register at the Guard House, then go to the General Office, where our administrative staff will assist you. Please do not go beyond the General Office until the purpose of your visit is ascertained. Our staff have been instructed to stop outsiders and to check on visitors, and CCTVs are placed around the school to help keep staff and students safe.",
+   "keys": "visitor visit gate guard register office cctv security",
+   "g": "Attendance and school hours"
+  },
+  {
+   "id": "claim",
+   "q": "Make an insurance claim after an accident",
+   "where": "MOE Group Personal Accident insurance",
+   "a": "The insurance covers accidents during school hours, school related activities, and travel directly to and from school, subject to claim limits. Seeking treatment at public healthcare institutions is strongly recommended. Annex B of the Term 1 letter on Parents Gateway has the coverage details and the online claim procedure.",
+   "keys": "insurance accident claim gpa injury hospital",
+   "g": "Money and insurance"
+  },
+  {
+   "id": "aa",
+   "q": "Ask about access arrangements for national examinations",
+   "where": "School website, then through the school",
+   "a": "The Singapore Examinations and Assessment Board grants access arrangements to candidates with specific physical and learning disabilities, without compromising what the examination assesses. They are subject to approval and to professional documentation submitted through the school. The school website links to the types, requirements and deadlines.",
+   "keys": "access arrangements seab special needs exam support aa",
+   "g": "Learning and examinations"
+  },
+  {
+   "id": "calendar",
+   "q": "Put the school's dates in my phone's calendar",
+   "where": "Calendar, on this site",
+   "a": "The key dates then sit in your own calendar. When we change a date, your calendar usually catches up within a day or so. For any change close to the day, we will write to you on Parents Gateway. If your phone does not offer to add the calendar, tap Download a copy instead; it saves the dates once and does not update.",
+   "keys": "calendar subscribe dates phone google apple outlook ics reminders key dates",
+   "steps": [
+    "This site | Open Calendar | Open Calendar on this site.",
+    "This site | Choose the level | Choose your child's level.",
+    "This site | Tap Add to my phone's calendar | Tap Add to my phone's calendar.",
+    "Your phone | Agree to add it | Your phone asks to add the calendar. Agree."
+   ],
+   "done": "The key dates are now in your calendar. Later changes usually follow within a day or so.",
+   "video": "media/films/calendar.mp4",
+   "g": "Talking with the school"
+  },
+  {
+   "id": "help",
+   "q": "Something else",
+   "where": "General Office",
+   "a": "Contact our General Office on 6256 9108 or at beatty_ss@moe.edu.sg and we will direct you to the right person.",
+   "tel": "62569108",
+   "keys": "help general office other question",
+   "g": "Talking with the school"
+  }
+ ],
+ "topics": [
+  {
+   "g": "Talking with the school",
+   "t": "Parent Engagement Sessions and Parent Teacher Meetings",
+   "b": [
+    "In Term 1, we meet Sec 1 and Sec 2 parents at a Parent Engagement Session, and Sec 3 and Sec 4/5 parents at a Parent Teacher Meeting. A Parent Teacher Meeting follows at the end of each semester. They are an opportunity to speak with your child's Form Teachers about progress in school.",
+    "The dates are in the Calendar, under For parents. The details reach you through Parents Gateway."
+   ],
+   "k": "ptm pes meeting engagement form teacher"
+  },
+  {
+   "g": "Talking with the school",
+   "t": "Follow Beatty on social media",
+   "b": [
+    "Our social media platforms give you some insight into the many activities and opportunities at Beatty. A thumbs up or a word of encouragement is always appreciated."
+   ],
+   "links": true,
+   "k": "facebook instagram linkedin socials"
+  },
+  {
+   "g": "Talking with the school",
+   "t": "Photographs and video",
+   "b": [
+    "There will be photography and videography at school activities and events, including Sec 1 Orientation, CCA sessions, school camps and Annual Awards Day. Photographs or video images of you or your child may be used in school publications, the school website, social media platforms and other communication channels. Please contact the General Office if you need more information."
+   ],
+   "k": "photo video image consent publication"
+  },
+  {
+   "g": "Learning and examinations",
+   "t": "No Mid Year Examinations: how progress is reported",
+   "b": [
+    "There are no Mid Year Examinations at any level. Term schedules and timetabling now place greater emphasis on a holistic and balanced education: life skills, character, a sense of citizenry and leadership.",
+    "Your child's performance and progress are captured in Progress Reports and Semestral Reports (Mid Year and End of Year)."
+   ],
+   "k": "exam mid year report results progress assessment semestral"
+  },
+  {
+   "g": "Learning and examinations",
+   "t": "Blended learning and Home Based Learning days",
+   "b": [
+    "Blended learning is a mix of home based and in school activities, online and offline. It develops your child's ability to be self regulated and self directed.",
+    "The days for 2027 are in the Calendar, under Home learning."
+   ],
+   "k": "hbl home based learning bl sls teams"
+  },
+  {
+   "g": "Attendance and school hours",
+   "t": "Mobile phones, smartwatches and lockers",
+   "b": [
+    "Students do not use mobile phones or smartwatches during school hours. Phones go into the class handphone lockers from the start to the end of the day.",
+    "Smartwatches are watches with communicative features (such as messaging, calling or social media) and photo or video capabilities. Fitness trackers are allowed as long as they only tell time and track fitness.",
+    "Valuables stay in lockers. Learning devices go into lockers during recess and whenever students leave the classroom. A good padlock or number lock is needed; these are sold at the school bookshop.",
+    "In an emergency during curriculum time, call the General Office on 6256 9108."
+   ],
+   "k": "phone handphone smartwatch locker padlock",
+   "film": "phones"
+  },
+  {
+   "g": "Character and conduct",
+   "t": "DREAM values and sense of self",
+   "b": [
+    "We believe strongly in educating each child to develop their sense of self. This needs a strong foundation in values and in social and emotional competencies.",
+    "Our DREAM values are Discipline, Resilience, Empathy, Adaptability and Mindfulness; we trust that you will reinforce these at home. The competencies students develop include self awareness, self management, relationship management, social awareness and responsible decision making.",
+    "Habits are crucial. Structure and order are fundamental to habits that serve each child for the longer term."
+   ],
+   "k": "values character cce sel habits"
+  },
+  {
+   "g": "Attendance and school hours",
+   "t": "School attire and appearance",
+   "b": [
+    "Students wear their school attire properly. Girls may have one pair of simple, matching, gold or silver coloured ear studs. Boys keep short hair and are always clean shaven. The full rules are in the Student Handbook."
+   ],
+   "k": "uniform shoes hair ear studs attire dress shave"
+  },
+  {
+   "g": "Character and conduct",
+   "t": "Vaping and smoking",
+   "b": [
+    "Our school takes a firm stand against vaping and smoking. They are serious offences that warrant school based disciplinary actions, in addition to the national penalties imposed by HSA. E vaporisers are illegal in Singapore.",
+    "Resources on the harms of vaping are available on Parent Hub."
+   ],
+   "k": "vape vaping smoke cigarette hsa"
+  },
+  {
+   "g": "Learning and examinations",
+   "t": "Assessments and intellectual honesty",
+   "b": [
+    "Assessments give meaningful feedback on understanding and effort. Intellectual dishonesty of any kind robs students of the productive struggle that builds real learning and confidence.",
+    "Please partner us at home: encourage honest effort, and help your child manage stress through the assessment period."
+   ],
+   "k": "cheating honesty exam stress integrity"
+  },
+  {
+   "g": "Getting to school",
+   "t": "Which gate to use in the morning",
+   "b": [
+    "During morning peak hours, students who walk or take public transport enter through Side Gate 2 (near the canteen) or Side Gate 3 (near the field). Page 5 of the Student Handbook has the locations and hours."
+   ],
+   "k": "gate walk bus mrt public transport side gate"
+  },
+  {
+   "g": "Getting to school",
+   "t": "Road safety",
+   "b": [
+    "Please remind your child to use designated crossings, not to run for buses or cross in front of or behind stationary buses, to stay alert and keep mobile devices away while crossing, and to obey the school security guards.",
+    "The Kerb Drill: look right, look left, look right again; make sure all vehicles have stopped; raise a hand; cross briskly.",
+    "Riders of e scooters under 16 must be supervised by an adult of at least 21. It is an offence to hold and use a mobile device while riding a bicycle or power assisted bicycle."
+   ],
+   "k": "road traffic crossing kerb drill scooter pmd"
+  },
+  {
+   "g": "Money and insurance",
+   "t": "School Bill",
+   "b": [
+    "The School Bill is an MOE initiative: a statement of your child's enrichment programmes and school charges. It is separate from school fees paid to MOE (the MOE Bill). Your child no longer needs to bring cash or cheques to school."
+   ],
+   "k": "bill fees payment charges enrichment"
+  },
+  {
+   "g": "Money and insurance",
+   "t": "Canteen prices and paying for food",
+   "b": [
+    "Students can tap and pay with their School Smart Card or EZ Link card. You may also apply for the POSB Smart Buddy card or watch, which lets you set an allowance and guide your child in spending and saving. Cash is still accepted.",
+    "For students on MOE or school based Financial Assistance Schemes, meal subsidies are provided in the School Smart Card or the POSB Smart Buddy Card."
+   ],
+   "k": "canteen food lunch recess bursary price smart buddy posb allowance fas subsidy financial assistance"
+  },
+  {
+   "g": "Money and insurance",
+   "t": "Beverage Container Return Scheme",
+   "b": [
+    "Qualifying bottles and cans sold in the canteen carry the 10 cent deposit mark. Students can return them at Return Right machines (nearest: Block 201, Toa Payoh North) for a refund, or donate them to school."
+   ],
+   "k": "bottle can deposit recycle return"
+  }
+ ],
+ "voices": [],
+ "library": [
+  {
+   "title": "Welcome to Beatty 2027",
+   "kind": "html",
+   "src": "media/2027/welcome-assembly.html",
+   "for": "child",
+   "term": 1,
+   "note": "The slides for our first assembly: five ordinary moments, and what it means to be rooted. Use the arrow keys or tap to move through it, then ask your child which moment stayed with them.",
+   "label": "Slides from assembly",
+   "short": "First assembly slides"
+  },
+  {
+   "title": "Paths",
+   "kind": "app",
+   "src": "https://harmanjohll.github.io/genapp/pathways/",
+   "for": "child",
+   "note": "Our planning tool for subjects and the roads they open. Try it with your child. It is private: nothing is sent to the school.",
+   "label": "Planning tool"
+  }
+ ],
+ "guides": [
+  {
+   "id": "sec1",
+   "title": "Starting Secondary 1 at Beatty",
+   "short": "Starting Sec 1",
+   "walk": true,
+   "for": "school",
+   "lv": [
+    1
+   ],
+   "term": 1,
+   "note": "Seven short steps for a new Beatty parent, from how your child will learn to the first conversation with a teacher.",
+   "keys": "new parent orientation first day start welcome sec 1 secondary one",
+   "body": [
+    "Welcome to the Beatty family. Secondary school asks more of a child, and of a parent, than primary school did. These seven steps cover what to prepare, what to expect and who to speak to. Take them at your own pace.",
+    "# Understand how your child will learn | class",
+    "Under Full Subject Based Banding, your child learns in one form class of mixed strengths, and takes each subject at the level that suits them. That level can change over time.",
+    "~ One form class, mixed > Each subject at G1, G2 or G3 > Levels can change as your child grows",
+    "[Read the Full SBB guide](#guide/fsbb)",
+    "# Prepare the learning device | tablet",
+    "Every secondary student owns a school prescribed Personal Learning Device under the National Digital Literacy Programme. At Beatty, it is an iPad with a pencil and keyboard case.",
+    "1. Indicate your intent to purchase | Parents of Secondary 1 students receive a Parents Gateway notification for this.",
+    "2. Decide whether to use Edusave | Complete Question 7 of the Standing Order Form. It needs Singpass; hardcopy forms are available from the Form Teacher.",
+    "3. Choose the after school settings | The Device Management Application keeps the device safer. You choose among the options through the Option Form, using Singpass.",
+    "> The default sleep hours start at 10.30pm, to help our students put the device down and sleep earlier.",
+    "[Read the learning device guide](#guide/device)",
+    "# Know the school day | clock",
+    "{film:phones}",
+    "* Attendance is compulsory. Every absence needs a valid reason, with a medical certificate or a parent's letter. Up to five parent's letters are accepted each semester, each excusing one day.",
+    "* Mobile phones and smartwatches are not used during school hours. Phones go into the class handphone lockers from the start to the end of the day.",
+    "* Valuables stay in lockers. A good padlock or number lock is needed; these are sold at the school bookshop.",
+    "* School attire is worn properly. The full rules are in the Student Handbook.",
+    "> In an emergency during curriculum time, call the General Office on 6256 9108.",
+    "# See how progress is shared | chart",
+    "There are no Mid Year Examinations at any level. We place greater emphasis on a holistic and balanced education: life skills, character, a sense of citizenry and leadership.",
+    "~ Progress Reports > Semestral Report, Mid Year > Semestral Report, End of Year",
+    "In Term 1, we meet Sec 1 and Sec 2 parents at a Parent Engagement Session, and Sec 3 and Sec 4/5 parents at a Parent Teacher Meeting. A Parent Teacher Meeting follows at the end of each semester. The dates are in the Calendar.",
+    "# Know who to speak to | chat",
+    "{film:speak}",
+    "1. About learning or how your child is settling in | Email the Form Teacher or subject teacher. Addresses are on the school website.",
+    "2. If the matter needs more attention | Email the Assistant Year Head or Year Head.",
+    "3. For anything urgent, or if you are unsure | Call the General Office on 6256 9108. We will point you the right way.",
+    "[Find more answers](#howto)",
+    "# Find your child's place | flag",
+    "Every student takes part in one Co Curricular Activity. It is where many friendships, and much of a child's sense of belonging, are formed.",
+    "[See the CCAs at Beatty](#guide/cca)",
+    "After lessons, our students have a safe place to study, play and be with friends.",
+    "[Read about care and support](#guide/care)",
+    "# Walk the journey with your child | heart",
+    "Our mission is to nurture Adaptive Thinkers, Agile Learners and Active Contributors. Our values are DREAM: Discipline, Resilience, Empathy, Adaptability and Mindfulness.",
+    "The year's theme gives you a shared language at home. Each term carries a letter and a question you can ask your child.",
+    "[See this year's theme](#heart)",
+    "All our Secondary 1 students also begin NEXUS@BTY, our signature programme.",
+    "[Read about NEXUS@BTY](#guide/nexus)",
+    "[See the 4/5 years ahead](#guide/fouryears)"
+   ],
+   "art": "path",
+   "ico": "flag"
+  },
+  {
+   "id": "fsbb",
+   "title": "Full Subject Based Banding, made plain",
+   "short": "Full SBB",
+   "for": "know",
+   "note": "One form class of mixed strengths, and each subject at the level that fits your child. How it works at Beatty.",
+   "keys": "fsbb full sbb subject based banding g1 g2 g3 posting group stream express normal sec",
+   "body": [
+    "Under Full Subject Based Banding, or Full SBB, your child belongs to one form class, with classmates of every strength, and takes each subject at the level that fits: G1, G2 or G3. A child can be strong in one subject and still growing in another, and the timetable respects that.",
+    "# One class, many strengths | class",
+    "Your child spends the day in a form class of mixed strengths. For a subject set by level, the class splits up: each student goes to a G3, G2 or G1 class for that lesson, then comes back. The film above follows three form classes through their day.",
+    "At Beatty, the form class learns these together, as one mixed class:",
+    "* Art, Music, Design and Technology, Food and Consumer Education",
+    "* Physical Education",
+    "* Character and Citizenship Education and Form Teacher Guidance",
+    "* NEXUS@BTY",
+    "* The Applied Learning Programme and assembly programmes",
+    "MOE describes the common curriculum as about one third of curriculum time.",
+    "These are taken by level, in G1, G2 or G3 classes: English Language, Mother Tongue Language, Mathematics and Science. Geography, History and Literature in English have levels too, as the list further down shows.",
+    "# What a Posting Group is | pin",
+    "Students enter secondary school through Posting Group 1, 2 or 3, based on the PSLE Score. The Posting Group decides the level at which your child starts most subjects.",
+    "> A Posting Group is a starting point. It does not decide where your child finishes.",
+    "{film:entry}",
+    "# G1, G2, G3: the level that fits | scale",
+    "English Language, Mother Tongue Language, Mathematics and Science are each taken at G1, G2 or G3. G3 is the most demanding.",
+    "{pick:al}",
+    "1. At Secondary 1 | The PSLE result in each subject decides the starting level, as above.",
+    "2. From Secondary 2 | Geography, History and Literature in English can also be taken at a more demanding level, by students who meet the criteria for that subject in Secondary 1 and show a positive attitude and strong commitment.",
+    "3. Along the way | A level can be adjusted, up or down, as your child's learning shows what fits. Your child's teachers will speak with you before any change.",
+    "{film:change}",
+    "# Lower secondary subjects at Beatty | book",
+    "English Language | G1 G2 G3",
+    "Mother Tongue Language | G1 G2 G3 | Chinese, Malay or Tamil Language at Beatty. Other Mother Tongue Languages are taught outside school, at G2 or G3.",
+    "Higher Mother Tongue | G3 | Higher Chinese, Higher Malay or Higher Tamil Language.",
+    "Mathematics | G1 G2 G3",
+    "Science | G1 G2 G3",
+    "Geography | G1 G2 G3",
+    "History | G1 G2 G3",
+    "Literature in English | G1 G2 G3",
+    "> At G1, Geography, History and Literature are taught as the Humanities Exposure Modules. Each can move to G2 on its own.",
+    "Also on the timetable, taken together as a class: Art, Music, Design and Technology, Food and Consumer Education, Physical Education, Character and Citizenship Education, and NEXUS@BTY.",
+    "# Where it leads | road",
+    "Students no longer sit separate O Level and N Level examinations. From 2027, students sit a common national examination and receive a common national certificate, which records each subject at the level it was taken.",
+    "Admission to post secondary institutions takes the subject levels into account. This is why the mix of levels matters more than any label.",
+    "{film:leads}",
+    "[Read MOE's guide to Full SBB](https://www.moe.gov.sg/psle-fsbb/full-subject-based-banding/main)",
+    "[See the 4/5 years ahead](#guide/fouryears)",
+    "# What you can do at home | home",
+    "* Ask about subjects, not labels. \"Which subject stretched you this week?\" opens more than \"Which group are you in?\"",
+    "* Treat a change of level as information, not a verdict. It tells us what fits now.",
+    "* Explore the road ahead together in Paths, our planning tool.",
+    "[Open Paths](https://harmanjohll.github.io/genapp/pathways/)"
+   ],
+   "art": "film:day",
+   "ico": "class"
+  },
+  {
+   "id": "subjects",
+   "title": "Choosing subjects for upper secondary",
+   "short": "Choosing subjects",
+   "for": "child",
+   "lv": [
+    2
+   ],
+   "note": "Build a combination basket by basket, see what each choice brings with it, and where each mix of levels can lead.",
+   "keys": "subject options combination streaming sec 3 upper secondary pure combined science humanities a maths poa nfs",
+   "body": [
+    "Towards the end of Secondary 2, your child chooses the subjects to take in upper secondary. Three questions frame the choice: where am I going, what choices are open to me, and how do I get there? Our part, and yours, is to help them choose with open eyes.",
+    "# Build a combination | basket",
+    "Subjects sit in baskets. Your child takes one from each, so subjects in the same basket cannot be taken together. Tap to try a combination and see what follows.",
+    "= 7 | subjects, mostly G3",
+    "= 6 | subjects, mostly G2",
+    "= 5 | subjects, mostly G1",
+    "{options}",
+    "# Seven, not eight | scale",
+    "From the 2028 Joint Admissions Exercise, admission to Junior College uses five subjects, not six: the score moves from L1R5 to L1R4. Success is not about taking the most subjects. It is about choosing the right number.",
+    "= 5 | subjects count for L1R4, from 2028",
+    "= 6 | subjects counted before, for L1R5",
+    "{pick:eight}",
+    "# Taking a subject at a more demanding level | up",
+    "1. If your child already takes a subject at a more demanding level | Continue at that level, provided the subject is passed and your child is promoted.",
+    "2. If your child wants to start at a more demanding level in Secondary 3 | 75% or more in that subject, in school results, opens G3 for a G2 student and G2 for a G1 student.",
+    "3. For Humanities | Your child first takes the compulsory Humanities at a level that is comfortable. A second, contrasting Humanities subject at G2 or G3 depends on readiness. Where the academic criterion is not met, we may look at attitude and disposition, case by case.",
+    "# Where each mix of levels can lead | road",
+    "The mix of levels matters more than any label. Tap a mix to see the routes it opens after secondary school.",
+    "{pick:routes}",
+    "* Polytechnic: a net ELR2B2 score of 26 points or better, and the entry requirements of the course.",
+    "* Millennia Institute: an L1R4 score of 20 or better, before bonus points.",
+    "* ITE: Nitec and Higher Nitec courses, Technical Diplomas and Work Study Diplomas.",
+    "[Explore the routes in Paths](https://harmanjohll.github.io/genapp/pathways/)",
+    "# The conversation before the choice | chat",
+    "1. Enjoyment and usefulness, both | Subjects a child enjoys bring engagement and better results. Useful subjects open doors. Weigh the two together.",
+    "2. Look back at lower secondary | Which subjects did your child enjoy, and do well in?",
+    "3. Read the Subject Options Booklet | It sets out the requirements, the expectations and the routes that follow from each subject.",
+    "4. Speak to the right person | Form Teachers see the whole child. Subject Teachers know aptitude in a subject. The ECG Counsellor knows the routes after secondary school.",
+    "> Being with friends is not a reason to choose a subject. Classes are formed by combination, and a new class is a chance to make new connections.",
+    "# How the exercise runs | calendar",
+    "1. Term 1 | A briefing for Secondary 2 parents at the Parent Engagement Session.",
+    "2. October | A briefing for students on the Subject Options Form, then choices are submitted online over a few days.",
+    "3. Early November | Results are released.",
+    "4. Within the week | Appeals are submitted. Each is reviewed on vacancies, academic suitability and the student's overall profile.",
+    "5. Mid November | Appeal results are released.",
+    "> The 2027 dates will be added here once confirmed, and will reach Secondary 2 parents through Parents Gateway.",
+    "Changing subjects in Secondary 3 or 4 is strongly discouraged, because of the content a child would have to catch up on. It is considered only in exceptional circumstances.",
+    "> Choose the path that allows your child to shine, not the one that burns them out."
+   ],
+   "art": "baskets",
+   "ico": "basket"
+  },
+  {
+   "id": "nexus",
+   "title": "NEXUS@BTY: our signature programme",
+   "short": "NEXUS@BTY",
+   "for": "know",
+   "note": "A 4/5 year journey that brings the world to our students: what every Beattyian does, and where NX301 and NX302 take selected Secondary 3 students.",
+   "keys": "nexus nx101 nx201 nx301 nx302 internationalisation industry attachment exchange overseas japan bali korea conference signature programme critical inquiry project stem playgrounds creative connections hosting timeline how long months compass logo adaptive thinkers agile learners active contributors",
+   "body": [
+    "Every Beattyian has latent gifts. Given the right opportunities and time, these grow into talents that can be shared with the community. NEXUS@BTY is how we make this belief real: a 4/5 year learning journey that connects every Beattyian to the world beyond the classroom.",
+    "# What NEXUS grows in your child | leaf",
+    "{grows}",
+    "# Three conditions in every NEXUS experience | eye",
+    "Students grow most when they learn alongside, and receive feedback from, communities beyond school.",
+    "1. An authentic audience | Students present their work to people who care about the outcome: industry professionals, international peers, local communities and parents.",
+    "2. Structured reflection | Students use tools and routines to process their experiences and track their own growth.",
+    "3. Contextual stretch | Every module places students in a setting that asks more of them than the classroom can.",
+    "# Secondary 1: NX101 Critical Cornerstones | search",
+    "For all students.",
+    "The Critical Inquiry Project spans Geography, Mathematics and Applied Learning. Students learn to ask good questions, evaluate evidence and communicate findings with confidence.",
+    "# Secondary 2: NX201 Constructive Curiosities | bulb",
+    "For all students.",
+    "In our STEM Playgrounds, students build design thinking and computational thinking as they explore Mathematics, the Sciences, Aesthetics and Artificial Intelligence, with a focus on generative AI.",
+    "# Secondary 3: Creative Connections | clock",
+    "For selected students, who take NX301, an international exchange, or NX302, an industry attachment.",
+    "~ Work on a project for about 7 months > Within it, time away, hosting, or with the industry > Project completed by the end of the year > Conference in the first week of January the following year",
+    "The time spent overseas, hosting our partners here, or at the workplace is only a part of the work, and varies from one project to the next.",
+    "= 2 in 3 | Secondary 3 students on an exchange, an attachment or both | 65",
+    "> How students are selected for NX301 and NX302, and this year's dates, reach Secondary 3 parents through Parents Gateway.",
+    "[Read the NX301 and NX302 Modules Handbook](https://isomer-user-content.by.gov.sg/657/3748ddf3-c325-4d8b-9644-3709489600fd/NEXUS@BTY%202026_NX%20301%20and%20302%20Modules%20Handbook.pdf)",
+    "# NX301 Internationalisation | globe",
+    "Inquiry anchored in a discipline, carried out with international partners through exchanges.",
+    "{globe}",
+    "= 8 | exchanges, in 7 places",
+    "= Up to 124 | Secondary 3 students each year | 48",
+    "# NX302 Industry Attachment | pin",
+    "Students work on real projects as contributors, mentored over months by professionals.",
+    "{sgmap}",
+    "= 6 | partners across Singapore",
+    "= 40 to 50 | Secondary 3 students each year | 17",
+    "# The NEXUS@BTY Conference | stage",
+    "The journey culminates in a showcase for the whole school, in the first week of January. Students who took NX301 or NX302 the year before, and are now in Secondary 4, present their work to teachers, parents, peers, industry partners and international guests.",
+    "> The next conference is on Thursday 7 January 2027.",
+    "# Making growth visible | trophy",
+    "NEXUS assesses both the work students produce and the dispositions they show along the way. Students also reflect regularly on their own progress, so growth is visible to them, not just to their teachers.",
+    "* Certificates of Distinction, Merit and Participation",
+    "* The EAGLES 21CC Award",
+    "* The Low Cheng Lum NEXUS Award for Civic, Cultural and Global Literacy, the programme's highest honour",
+    "# Ask your child | ask",
+    "* What problem is your group working on, and who is it for?",
+    "* What did you try that did not work? What did you change?",
+    "* Where did two subjects meet in a way you did not expect?"
+   ],
+   "art": "nexus",
+   "ico": "nexus",
+   "artline": "Nexus: a connection, or a series of connections, linking two or more things; a central or focal point."
+  },
+  {
+   "id": "fouryears",
+   "title": "4/5 years at Beatty, at a glance",
+   "short": "4/5 years at Beatty",
+   "for": "child",
+   "note": "What each year is for: the theme, the service project, the career guidance and the NEXUS module, level by level.",
+   "keys": "cce via values in action ecg education career guidance level theme journey sec 1 2 3 4 5 course discovery work attachment eae",
+   "body": [
+    "A Beattyian's years with us are designed as one journey. Each level has a theme, and the programmes of that year serve it. Knowing the theme of your child's year gives you a way into the conversation at home.",
+    "# Secondary 1: Understanding self | people",
+    "We hope for a positive and committed student with a strong sense of belonging to the school.",
+    "1. Values in Action | Care and respect for the environment: being an advocate and raising environmental awareness in school.",
+    "2. Education and Career Guidance | Self awareness: discovering learning styles and work values.",
+    "3. NEXUS@BTY | NX101 Critical Cornerstones, an inquiry project across Geography, Mathematics and Applied Learning.",
+    "# Secondary 2: Valuing others | hands",
+    "We hope for a team player who values others and shows creativity and critical thinking in solving problems.",
+    "1. Values in Action | Understanding and serving the needs of the elderly in the neighbourhood, with our community partners.",
+    "2. Education and Career Guidance | Exploring careers and making informed subject choices, including Course Discovery Day.",
+    "3. NEXUS@BTY | NX201 Constructive Curiosities, with a focus on generative AI.",
+    "[Read the guide to choosing subjects](#guide/subjects)",
+    "# Secondary 3: Contributing to the community | flag",
+    "We hope for a confident leader who cares for others and contributes actively to the community.",
+    "1. Values in Action | As a class, students identify an area of concern, then plan and carry out a project to address it.",
+    "2. Education and Career Guidance | Exploring and planning: learning journeys to institutions of higher learning and industries, and the Work Attachment Programme.",
+    "3. NEXUS@BTY | For selected students, NX301 Internationalisation or NX302 Industry Attachment, over about 7 months.",
+    "# Secondary 4/5: Embracing national and global challenges | globe",
+    "We hope for a global citizen who is a leader with integrity, rooted to Singapore.",
+    "1. Values in Action | Reflecting on and responding to the needs of the national and global community.",
+    "2. Education and Career Guidance | Planning and deciding on post secondary education: ECG Day, talks and workshops on Early Admissions, polytechnic open house visits and interviewing skills.",
+    "3. NEXUS@BTY | The NEXUS@BTY Conference, in the first week of January, where students present the work they began in Secondary 3.",
+    "# How character is taught | heart",
+    "Character and Citizenship Education has curriculum time every Wednesday and on some Thursdays, one hour a lesson. Our model is Head, Heart and Hand: we teach the values, engage the will to do right, and give our students the chance to practise.",
+    "~ Head: know > Heart: care > Hand: act",
+    "# Ask your child | ask",
+    "* What is your level's theme this year, and where have you seen it in school?",
+    "* Who did your class serve, and what did you learn from them?",
+    "* What is one job you learnt about that you had never heard of?"
+   ],
+   "art": "stairs",
+   "ico": "stairs"
+  },
+  {
+   "id": "cca",
+   "title": "Co Curricular Activities at Beatty",
+   "short": "CCAs",
+   "for": "child",
+   "note": "The CCAs we offer, the one rule about changing, and how CCA counts when your child leaves us.",
+   "keys": "cca co curricular activity leaps bonus points uniformed group band sports performing arts club ncc npcc ncdcc scouts",
+   "body": [
+    "CCAs are an integral part of a holistic education. Through CCA, our students discover their interests and talents, and forge friendships with schoolmates from diverse backgrounds as they learn, play and grow together.",
+    "= 17 | CCAs to choose from",
+    "= 4 | groups",
+    "= 1 | CCA for every student",
+    "# Uniformed Groups | shield",
+    "* Boys' Brigade",
+    "* National Cadet Corps (NCC)",
+    "* National Civil Defence Cadet Corps (NCDCC)",
+    "* National Police Cadet Corps (NPCC)",
+    "* Scouts",
+    "# Performing Arts | music",
+    "* Chinese Orchestra",
+    "* Choir",
+    "* Concert Band",
+    "* Drama Club",
+    "* Malay Dance",
+    "* Modern Dance",
+    "# Sports and Games | ball",
+    "* Badminton",
+    "* Canoeing",
+    "* Football",
+    "* Volleyball",
+    "* Wushu",
+    "# Clubs and Societies | code",
+    "* Infocomm Club",
+    "# Choosing, and staying | loop",
+    "> Students in the school band, NCC, NPCC or NCDCC do not change CCA during their secondary school years, except for medical reasons. It is worth choosing with care.",
+    "# How CCA counts | trophy",
+    "~ Take part, year after year > Attainment is recognised at graduation > Bonus points for admission",
+    "At the end of the graduating year, your child's attainment in CCA is recognised under LEAPS 2.0. This translates into bonus points that can be used for admission to Junior Colleges, Polytechnics and the Institute of Technical Education.",
+    "[Read the LEAPS 2.0 guide](https://isomer-user-content.by.gov.sg/657/93a2d887-88b5-48e7-b665-138ccaeacf86/LEAPS%202.pdf)",
+    "# Ask your child | ask",
+    "* What did you get better at this month?",
+    "* Who in your CCA do you look up to, and why?"
+   ],
+   "art": "play",
+   "ico": "ball"
+  },
+  {
+   "id": "device",
+   "title": "The learning device: buying, settings and repairs",
+   "short": "The learning device",
+   "for": "know",
+   "lv": [
+    1
+   ],
+   "note": "What the school prescribed iPad bundle costs, the after school options you control, and what to do if it breaks or is lost.",
+   "keys": "pld ipad personal learning device ndlp dma jamf price cost edusave insurance warranty repair lost asiapac helpdesk",
+   "body": [
+    "Under the National Digital Literacy Programme, every secondary student owns a school prescribed Personal Learning Device. It is used with the Singapore Student Learning Space and other tools to personalise learning, and to build the digital skills our students need.",
+    "{howto:pld}",
+    "# What we have selected | tablet",
+    "The Apple iPad, 11 inch (A16), in the Enhanced Bundle. Prices are as at December 2026.",
+    "= $991.90 | for the bundle, with GST",
+    "= 3 | years of warranty and insurance",
+    "iPad, 128GB | With three years of Apple Care for Schools and three years of insurance: $680.00",
+    "Upgrade to four years of warranty and insurance | $19.00",
+    "Apple Pencil (USB C) | $96.00",
+    "Logitech Keyboard Case (Rugged Combo 4) | $115.00",
+    "Total | $910.00 before GST. $991.90 with GST.",
+    "> Students may use funds from their Edusave Account to pay for the device.",
+    "# Buying it | cart",
+    "1. Read the Parents Gateway notification | It carries the details of the purchase.",
+    "2. Indicate your intent to purchase | Parents without Singpass or Parents Gateway can ask the Form Teacher for the hardcopy letter.",
+    "3. To use Edusave | Complete Question 7 of the Standing Order Form.",
+    "# After school settings: your choice | settings",
+    "The Device Management Application is installed on every device to provide a safer digital learning environment and to prevent misuse. For after school hours, parents choose among three options: the Default Option, Option A or Option B.",
+    "* The school will tell you how to make your first choice.",
+    "* You can ask to change your option later. Requests are processed once a term.",
+    "* Apps that you or your child install after school hours are disabled during school hours.",
+    "[Ask to change your option](https://go.gov.sg/btysschangeofdmaoptions)",
+    "# If the device is faulty or damaged | tool",
+    "This applies to devices bought through the school's bulk tender.",
+    "1. Contact the AsiaPac Helpdesk to log a case | Have the brand and model, the serial number, your name and contact number ready.",
+    "2. Follow the Helpdesk's advice | You may be asked to bring the device to the service centre.",
+    "Or use the collection service in school, once every two weeks:",
+    "1. Hand the device to the School Based Helpdesk | A case is logged and the school arranges collection.",
+    "2. The device is repaired | Depending on parts, it returns on the next collection day. If the damage is not under warranty, AsiaPac will ask for your consent to claim from insurance.",
+    "3. Your child is told when to collect it | From the School Based Helpdesk.",
+    "# If the device is lost | search",
+    "1. Make a police report and inform the school | The report is needed for any insurance claim.",
+    "2. The school locks the device remotely | So that it cannot be used.",
+    "3. Contact AsiaPac | If the loss is covered by the insurance, they will advise you on the claim.",
+    "> Insurance covers damage or loss from fire, lightning, power surges, accidents such as a spill or a drop, theft by forcible entry, and robbery: two repairs or one replacement.",
+    "# Parenting in a digital age | shield",
+    "[Parenting for Wellness: toolbox for parents](https://go.gov.sg/pfw-toolbox-for-parents)",
+    "[More on the school website](https://www.beattysec.moe.edu.sg/resources/ndlp/)"
+   ],
+   "art": "tablet",
+   "ico": "tablet"
+  },
+  {
+   "id": "care",
+   "title": "Care, support and partnership",
+   "short": "Care and support",
+   "for": "school",
+   "note": "How we approach discipline, the safe place our students have after school, and how parents can join in.",
+   "keys": "after school engagement ase cabin synergy drop in discipline student management psg parent support group family matters triple p parenting workshop",
+   "body": [
+    "A child learns best when they feel safe, known and connected. This is the work of the whole school, and it is work we share with you.",
+    "# Discipline, as we see it | scale",
+    "We take a positive and proactive approach. Discipline is an educative process: every student has the capacity to manage themselves and to treat others with respect and responsibility.",
+    "~ Aware of self > Accountable for own actions > Responsible to others",
+    "Guided by DREAM, we hope for students who reflect and build good habits, who know that their words and actions affect others, and who see their part in a respectful culture.",
+    "# After school: a place to be | home",
+    "Our After School Engagement Programme offers enriching activities and support beyond lesson hours, in a safe and caring environment.",
+    "Cabin Synergy@Beatty is a drop in centre within the school, where students can be with friends after school. There are games tables, consoles and board games.",
+    "= 2.45pm | opens, Monday to Thursday",
+    "= 1.00pm | opens on Friday",
+    "= 5.00pm | closes",
+    "* Academic support: the Homework Café and the Study Support programme",
+    "* Competitions within the school: board games and sports",
+    "* Workshops on craft, soft skills and life skills",
+    "* Values in Action activities and the Bully Free Campaign",
+    "# Family Matters@School | heart",
+    "We partner the Ministry of Social and Family Development to offer parenting talks and workshops, conducted by trained instructors and professional counsellors.",
+    "Under this, the school runs the Positive Parenting Programme (Triple P). Parents of Secondary 1 and 2 students receive an invitation each January asking about their parenting needs.",
+    "# The Parent Support Group | people",
+    "Our PSG is a group of parents who believe that a thriving school community is built on the involvement and support of parents. There is no membership fee.",
+    "1. Engage | Looking after a parent's own wellbeing, through sessions, resources and discussion.",
+    "2. Encourage | Bonding between parent and child, through events and activities.",
+    "3. Enrich | Workshops and tea sessions, where parents connect, share and support one another.",
+    "[Join the PSG, on the school website](https://www.beattysec.moe.edu.sg/our-community/psg/)",
+    "[Hear from our PSG and alumni](#voices)"
+   ],
+   "art": "care",
+   "ico": "heart"
+  },
+  {
+   "id": "learn",
+   "title": "How a Beattyian learns",
+   "short": "How a Beattyian learns",
+   "for": "child",
+   "note": "Learning to learn: one rhythm for every learning experience, the four habits we teach, and three questions that help at the study table.",
+   "keys": "learning to learn agile learner metacognition grow study habits revision prepare participate process homework habits map act ask rhythm feedback aim scrutinise know acknowledge connect test gift rise own watch make apply practise camp cca",
+   "body": [
+    "We want every Beattyian to be an Agile Learner: a young person who knows how to learn, and who can therefore keep learning long after school. This is taught, practised and reflected on. It is not left to chance.",
+    "This is for every learning experience, not only for academic subjects. A student learns in the same way in class, in CCA, at camp and at home.",
+    "# Three pillars | bulb",
+    "{pillars}",
+    "1. Acquisition | Taking in knowledge and skills well, with methods grounded in the science of learning and the good use of feedback.",
+    "2. Application | Using what is learnt in real contexts, across subjects, on issues that matter locally and globally.",
+    "3. Metacognition | Thinking about one's own thinking: reflecting, setting goals and adjusting. We use the GROW model for this.",
+    "# The Beattyians' Learning Practice | loop",
+    "Every learning experience asks three things of a student: to prepare for it, to participate in it, and to process it afterwards.",
+    "Process leads back to Prepare. What a student takes from one match, one rehearsal or one lesson is what they bring to the next.",
+    "# Four habits | star",
+    "Within that rhythm, we teach four habits. They can come in at any point, in any order, and each one goes round again.",
+    "{habits}",
+    "# At the study table | ask",
+    "You do not need to know the subject to help. These three questions follow the same practice.",
+    "* Before: what do you already know about this, and what are you trying to find out?",
+    "* During: where did you get stuck, and what did you try?",
+    "* After: what would you do differently next time?"
+   ],
+   "art": "film:learn",
+   "ico": "bulb"
+  }
+ ],
+ "sets": {
+  "home": {
+   "name": "Beatty Secondary School",
+   "lat": 1.3405,
+   "lon": 103.8496
+  },
+  "sgmap": {
+   "w": 1086,
+   "h": 800,
+   "x0": 515,
+   "lon0": 103.83,
+   "kx": 2050,
+   "y0": 85,
+   "lat0": 1.468,
+   "ky": 2078,
+   "home": [
+    425,
+    225
+   ]
+  },
+  "exchanges": [
+   {
+    "short": "Mihara, Japan",
+    "code": "NX301 · Japan",
+    "name": "Science Research Exchange, Mihara",
+    "what": "Research in the sciences with our partner school in Mihara, Hiroshima.",
+    "who": "10 to 12 Secondary 3 students",
+    "lat": 34.4,
+    "lon": 133.08,
+    "col": "#EC5A5F"
+   },
+   {
+    "short": "Mutsuzawa, Japan",
+    "code": "NX301 · Japan",
+    "name": "Science and Mathematics Research Exchange, Mutsuzawa",
+    "what": "Research in science and mathematics with Mutsuzawa High School.",
+    "who": "10 to 12 Secondary 3 students",
+    "lat": 35.43,
+    "lon": 140.32,
+    "col": "#B5D334"
+   },
+   {
+    "short": "Seoul, South Korea",
+    "code": "NX301 · South Korea",
+    "name": "A.I. Research Exchange",
+    "what": "Research in artificial intelligence with middle schools in South Korea.",
+    "who": "8 to 10 Secondary 3 students",
+    "lat": 37.56,
+    "lon": 126.97,
+    "col": "#D64FA0"
+   },
+   {
+    "short": "Auckland, New Zealand",
+    "code": "NX301 · New Zealand",
+    "name": "Leadership in Sustainability",
+    "what": "Leadership in sustainability, with Aorere College.",
+    "who": "8 to 10 Secondary 3 students",
+    "lat": -36.98,
+    "lon": 174.85,
+    "col": "#2BB3A8"
+   },
+   {
+    "short": "Bali: Geography",
+    "code": "NX301 · Indonesia",
+    "name": "Geographical Investigation, Bali",
+    "what": "Our geographers read a real volcanic landscape.",
+    "who": "All Secondary 3 Geography students",
+    "lat": -8.67,
+    "lon": 115.22,
+    "col": "#F28C28"
+   },
+   {
+    "short": "Bali: Literature",
+    "code": "NX301 · Indonesia",
+    "name": "Reimagining Shakespeare, Bali",
+    "what": "A literature immersion across cultures.",
+    "who": "All Secondary 3 Literature students",
+    "lat": -8.3,
+    "lon": 115.6,
+    "col": "#FFB36B"
+   },
+   {
+    "short": "Hanoi, Vietnam",
+    "code": "NX301 · Vietnam",
+    "name": "Ecostewardship Exchange",
+    "what": "Caring for the environment, learnt alongside partners in Hanoi.",
+    "who": "16 to 20 Secondary 3 students",
+    "lat": 21.03,
+    "lon": 105.85,
+    "col": "#8E7CFF"
+   },
+   {
+    "short": "Estonia, online",
+    "code": "NX301 · Estonia",
+    "name": "Digital Citizenship and Smart Nations",
+    "what": "A virtual exchange with partners in Estonia.",
+    "who": "12 to 20 Secondary 3 students",
+    "lat": 59.43,
+    "lon": 24.75,
+    "col": "#7FD3F7",
+    "online": true
+   }
+  ],
+  "attachments": [
+   {
+    "short": "Rockwell Automation",
+    "pin": "Rockwell",
+    "kind": "NX302 · Industry",
+    "name": "Rockwell Automation",
+    "what": "A head start in industrial automation, in Tuas: cybersecurity, digital twins and sustainability.",
+    "lat": 1.342,
+    "lon": 103.642,
+    "col": "#FFE200",
+    "head": [
+     175,
+     110
+    ]
+   },
+   {
+    "short": "A*STAR",
+    "kind": "NX302 · Research",
+    "name": "A*STAR",
+    "what": "Research, alongside the scientists of A*STAR.",
+    "lat": 1.2991,
+    "lon": 103.7877,
+    "col": "#7FD3F7",
+    "head": [
+     372,
+     575
+    ]
+   },
+   {
+    "short": "Pacific International Lines",
+    "kind": "NX302 · Maritime",
+    "name": "Pacific International Lines",
+    "what": "How the world trades: logistics, materials and corporate communications, with the shipping line.",
+    "lat": 1.279,
+    "lon": 103.8478,
+    "col": "#F5F0E8",
+    "head": [
+     640,
+     590
+    ],
+    "pin": "PIL"
+   },
+   {
+    "short": "Berita Harian",
+    "kind": "NX302 · Media",
+    "name": "Berita Harian (SPH)",
+    "what": "An attachment in the newsroom, a street away from school.",
+    "lat": 1.3393,
+    "lon": 103.8525,
+    "col": "#EC3237",
+    "head": [
+     850,
+     250
+    ],
+    "nudge": [
+     7,
+     -5
+    ]
+   },
+   {
+    "short": "Tamil Murasu",
+    "kind": "NX302 · Media",
+    "name": "Tamil Murasu (SPH)",
+    "what": "An attachment in the newsroom, a street away from school.",
+    "lat": 1.3393,
+    "lon": 103.8525,
+    "col": "#A77BEA",
+    "head": [
+     850,
+     440
+    ],
+    "nudge": [
+     7,
+     6
+    ]
+   },
+   {
+    "short": "ITE College Central",
+    "kind": "NX302 · Engineering",
+    "name": "ITE College Central",
+    "what": "Electrical engineering, hands on, in Ang Mo Kio.",
+    "lat": 1.3775,
+    "lon": 103.8564,
+    "col": "#2BB3A8",
+    "head": [
+     690,
+     22
+    ],
+    "pin": "ITE Central"
+   }
+  ],
+  "pick": {
+   "al": {
+    "ask": "If, in English, Mathematics, Science or Mother Tongue at the PSLE, my child",
+    "then": "then, in that subject",
+    "items": [
+     {
+      "if": "scored AL 5 or better, at Standard level",
+      "then": [
+       "May take the subject at G3"
+      ],
+      "note": "This applies to students in Posting Groups 1 and 2."
+     },
+     {
+      "if": "scored AL 6, at Standard level",
+      "then": [
+       "May take the subject at G2"
+      ],
+      "note": "This applies to students in Posting Group 1."
+     },
+     {
+      "if": "scored AL A, at Foundation level",
+      "then": [
+       "May take the subject at G2"
+      ],
+      "note": "This applies to students in Posting Group 1."
+     },
+     {
+      "if": "is in Posting Group 3",
+      "then": [
+       "Takes all subjects at G3, whatever the AL score in each subject"
+      ]
+     }
+    ]
+   },
+   "eight": {
+    "ask": "If my child takes",
+    "then": "then",
+    "items": [
+     {
+      "if": "7 subjects",
+      "then": [
+       "There is room to replace a weaker subject when the L1R4 score is computed",
+       "Interests can be deepened",
+       "The stretch is balanced, without excessive pressure",
+       "It is still manageable with CCA, leadership and enrichment"
+      ]
+     },
+     {
+      "if": "8 subjects",
+      "warn": true,
+      "then": [
+       "There is no added advantage for JC or polytechnic admission: L1R4 still uses five subjects",
+       "The workload rises, and so does the risk of burnout",
+       "There is less time for CCA, personal growth and rest",
+       "Overall performance may suffer if a child is stretched too thin"
+      ],
+      "note": "Requests for an eighth subject are rare, and are considered only for students who consistently show strong results and manage themselves well."
+     }
+    ]
+   },
+   "routes": {
+    "ask": "If my child takes at least",
+    "then": "then these routes are open",
+    "all": [
+     "Higher Nitec, 3 years",
+     "Higher Nitec, 2 years",
+     "NAFA Foundation Programme",
+     "Arts Institutions",
+     "Polytechnic Foundation Programme",
+     "Polytechnic, Year 1",
+     "Millennia Institute",
+     "Junior College"
+    ],
+    "items": [
+     {
+      "if": "5 subjects at G3",
+      "then": [
+       "Higher Nitec, 3 years",
+       "Higher Nitec, 2 years",
+       "NAFA Foundation Programme",
+       "Arts Institutions",
+       "Polytechnic Foundation Programme",
+       "Polytechnic, Year 1",
+       "Millennia Institute",
+       "Junior College"
+      ],
+      "note": "Each route has its own entry score and subject requirements."
+     },
+     {
+      "if": "4 subjects at G3 and 1 at G2",
+      "then": [
+       "Higher Nitec, 3 years",
+       "Higher Nitec, 2 years",
+       "NAFA Foundation Programme",
+       "Arts Institutions",
+       "Polytechnic Foundation Programme",
+       "Polytechnic, Year 1"
+      ],
+      "note": "Each route has its own entry score and subject requirements."
+     },
+     {
+      "if": "5 subjects at G2",
+      "then": [
+       "Higher Nitec, 3 years",
+       "Higher Nitec, 2 years",
+       "NAFA Foundation Programme",
+       "Polytechnic Foundation Programme"
+      ],
+      "note": "Each route has its own entry score and subject requirements."
+     },
+     {
+      "if": "4 subjects at G1",
+      "then": [
+       "Higher Nitec, 3 years",
+       "Higher Nitec, 2 years"
+      ],
+      "note": "Students with four G1 subjects join Year 1 of Higher Nitec, and may be offered the accelerated pathway of about two years if they meet the academic requirements in their first semester."
+     }
+    ]
+   }
+  },
+  "options": {
+   "fine": "The criteria are those shared with the 2026 Secondary 2 cohort; they are reviewed each year. A class may not be offered if ten or fewer students choose it. Nothing you tap here is saved or sent.",
+   "profiles": [
+    {
+     "id": "g3",
+     "label": "Mostly G3",
+     "n": "7 subjects",
+     "fixed": [
+      "English Language",
+      "Mathematics",
+      "Mother Tongue Language"
+     ]
+    },
+    {
+     "id": "g2",
+     "label": "Mostly G2",
+     "n": "6 subjects",
+     "fixed": [
+      "English Language",
+      "Mathematics",
+      "Mother Tongue Language"
+     ]
+    },
+    {
+     "id": "g1",
+     "label": "Mostly G1",
+     "n": "5 subjects",
+     "fixed": [
+      "English Language",
+      "Mathematics",
+      "Mother Tongue Language",
+      "Computing",
+      "Science"
+     ],
+     "say": "Humanities is also taken at G1; Social Studies at G1 has no examination. G1 Science asks for 50% or more in G1 Science."
+    }
+   ],
+   "baskets": [
+    {
+     "id": "hum",
+     "name": "Humanities",
+     "for": [
+      "g3",
+      "g2"
+     ],
+     "items": [
+      {
+       "id": "h3g",
+       "name": "Social Studies with Geography",
+       "lv": 3,
+       "for": [
+        "g3"
+       ]
+      },
+      {
+       "id": "h3h",
+       "name": "Social Studies with History",
+       "lv": 3,
+       "for": [
+        "g3"
+       ]
+      },
+      {
+       "id": "h2g",
+       "name": "Social Studies with Geography",
+       "lv": 2,
+       "for": [
+        "g2"
+       ]
+      },
+      {
+       "id": "h2h",
+       "name": "Social Studies with History",
+       "lv": 2,
+       "for": [
+        "g2"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "sci",
+     "name": "Science",
+     "for": [
+      "g3",
+      "g2"
+     ],
+     "items": [
+      {
+       "id": "chem",
+       "name": "Chemistry",
+       "lv": 3,
+       "for": [
+        "g3"
+       ],
+       "tags": [
+        "chem"
+       ],
+       "need": "70% or more in G3 Science and in G3 Mathematics."
+      },
+      {
+       "id": "scp3",
+       "name": "Science (Physics, Chemistry)",
+       "lv": 3,
+       "for": [
+        "g3"
+       ]
+      },
+      {
+       "id": "scb3",
+       "name": "Science (Chemistry, Biology)",
+       "lv": 3,
+       "for": [
+        "g3"
+       ]
+      },
+      {
+       "id": "scp2",
+       "name": "Science (Physics, Chemistry)",
+       "lv": 2,
+       "for": [
+        "g2"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "s6",
+     "name": "One more: a science, a humanity or a coursework subject",
+     "for": [
+      "g3",
+      "g2"
+     ],
+     "items": [
+      {
+       "id": "phy",
+       "name": "Physics",
+       "lv": 3,
+       "for": [
+        "g3"
+       ],
+       "tags": [
+        "pure2"
+       ],
+       "need": "70% or more in G3 Science and in G3 Mathematics."
+      },
+      {
+       "id": "bio",
+       "name": "Biology",
+       "lv": 3,
+       "for": [
+        "g3"
+       ],
+       "tags": [
+        "pure2"
+       ],
+       "need": "70% or more in G3 Science and in G3 Mathematics, and 60% or more in G3 English."
+      },
+      {
+       "id": "geo",
+       "name": "Geography",
+       "lv": 3,
+       "for": [
+        "g3"
+       ],
+       "need": "60% or more in G3 Geography and in G3 English."
+      },
+      {
+       "id": "lit",
+       "name": "Literature in English",
+       "lv": 3,
+       "for": [
+        "g3"
+       ],
+       "need": "65% or more in G3 Literature, and 60% or more in G3 English."
+      },
+      {
+       "id": "art3",
+       "name": "Art",
+       "lv": 3,
+       "for": [
+        "g3"
+       ],
+       "tags": [
+        "course"
+       ],
+       "need": "70% or more in Art."
+      },
+      {
+       "id": "nfs3",
+       "name": "Nutrition and Food Science",
+       "lv": 3,
+       "for": [
+        "g3"
+       ],
+       "tags": [
+        "course"
+       ],
+       "need": "70% or more in Food and Consumer Education. Each teaching group takes up to 20 students."
+      },
+      {
+       "id": "comp3",
+       "name": "Computing",
+       "lv": 3,
+       "for": [
+        "g3"
+       ],
+       "need": "Taught at another school or centre."
+      },
+      {
+       "id": "art2",
+       "name": "Art",
+       "lv": 2,
+       "for": [
+        "g3",
+        "g2"
+       ],
+       "tags": [
+        "course"
+       ],
+       "need": "60% or more in Art."
+      },
+      {
+       "id": "dt2",
+       "name": "Design and Technology",
+       "lv": 2,
+       "for": [
+        "g3",
+        "g2"
+       ],
+       "tags": [
+        "course"
+       ],
+       "need": "60% or more in Design and Technology and 50% or more in Science, subject to teachers' recommendations. Each teaching group takes up to 20 students."
+      },
+      {
+       "id": "nfs2",
+       "name": "Nutrition and Food Science",
+       "lv": 2,
+       "for": [
+        "g3",
+        "g2"
+       ],
+       "tags": [
+        "course"
+       ],
+       "need": "60% or more in Food and Consumer Education. Each teaching group takes up to 20 students."
+      }
+     ]
+    },
+    {
+     "id": "s7",
+     "name": "Mathematics or business",
+     "for": [
+      "g3"
+     ],
+     "items": [
+      {
+       "id": "amath",
+       "name": "Additional Mathematics",
+       "lv": 3,
+       "for": [
+        "g3"
+       ],
+       "tags": [
+        "amath"
+       ],
+       "need": "70% or more in G3 Mathematics."
+      },
+      {
+       "id": "poa",
+       "name": "Principles of Accounts",
+       "lv": 3,
+       "for": [
+        "g3"
+       ],
+       "need": "50% or more in G3 English and in G3 Mathematics."
+      }
+     ]
+    },
+    {
+     "id": "plus",
+     "name": "An eighth subject",
+     "optional": true,
+     "for": [
+      "g3"
+     ],
+     "items": [
+      {
+       "id": "p_geo",
+       "name": "Geography",
+       "lv": 3,
+       "for": [
+        "g3"
+       ],
+       "tags": [
+        "afterphy"
+       ],
+       "need": "60% or more in G3 Geography and in G3 English."
+      },
+      {
+       "id": "p_lit",
+       "name": "Literature in English",
+       "lv": 3,
+       "for": [
+        "g3"
+       ],
+       "tags": [
+        "afterphy"
+       ],
+       "need": "65% or more in G3 Literature, and 60% or more in G3 English."
+      },
+      {
+       "id": "p_bio",
+       "name": "Biology",
+       "lv": 3,
+       "for": [
+        "g3"
+       ],
+       "tags": [
+        "afterphy",
+        "pure2"
+       ],
+       "need": "70% or more in G3 Science and in G3 Mathematics, and 60% or more in G3 English."
+      },
+      {
+       "id": "p_art3",
+       "name": "Art",
+       "lv": 3,
+       "for": [
+        "g3"
+       ],
+       "tags": [
+        "course"
+       ],
+       "need": "70% or more in Art."
+      },
+      {
+       "id": "p_nfs3",
+       "name": "Nutrition and Food Science",
+       "lv": 3,
+       "for": [
+        "g3"
+       ],
+       "tags": [
+        "course"
+       ],
+       "need": "70% or more in Food and Consumer Education."
+      },
+      {
+       "id": "p_art2",
+       "name": "Art",
+       "lv": 2,
+       "for": [
+        "g3"
+       ],
+       "tags": [
+        "course"
+       ],
+       "need": "60% or more in Art."
+      },
+      {
+       "id": "p_dt2",
+       "name": "Design and Technology",
+       "lv": 2,
+       "for": [
+        "g3"
+       ],
+       "tags": [
+        "course"
+       ],
+       "need": "60% or more in Design and Technology and 50% or more in Science, subject to teachers' recommendations."
+      },
+      {
+       "id": "p_nfs2",
+       "name": "Nutrition and Food Science",
+       "lv": 2,
+       "for": [
+        "g3"
+       ],
+       "tags": [
+        "course"
+       ],
+       "need": "60% or more in Food and Consumer Education."
+      }
+     ]
+    }
+   ]
+  },
+  "habits": [
+   {
+    "id": "GROW",
+    "what": "their thinking",
+    "steps": [
+     {
+      "w": "Gift yourself success",
+      "q": [
+       "What is one thing I understand from this learning experience?",
+       "How would I teach or explain this to a friend?"
+      ]
+     },
+     {
+      "w": "Rise above with small steps",
+      "q": [
+       "What is one thing I do not yet understand?",
+       "What will I do to improve?"
+      ]
+     },
+     {
+      "w": "Own your knowledge",
+      "q": [
+       "What is one real life example or application?",
+       "How have I taught or shared this with a friend or family?"
+      ]
+     },
+     {
+      "w": "Watch for what comes next",
+      "q": [
+       "What is coming up next?",
+       "What do I already know about it, or expect from it?"
+      ]
+     }
+    ]
+   },
+   {
+    "id": "ACT",
+    "what": "on feedback",
+    "steps": [
+     {
+      "w": "Acknowledge",
+      "q": [
+       "How do I feel about the feedback?",
+       "How might the feedback help me learn better?"
+      ]
+     },
+     {
+      "w": "Connect",
+      "q": [
+       "How does this connect with the success criteria, or with my goals?",
+       "How does this connect with previous feedback?"
+      ]
+     },
+     {
+      "w": "Test",
+      "q": [
+       "What habit do I need to adjust, and what is one thing I will do differently?",
+       "How will I know I am improving?"
+      ]
+     }
+    ]
+   },
+   {
+    "id": "MAP",
+    "what": "their learning",
+    "steps": [
+     {
+      "w": "Make",
+      "q": [
+       "Make notes and concept maps, so that learning and thinking can be seen."
+      ]
+     },
+     {
+      "w": "Apply",
+      "q": [
+       "Use what is learnt somewhere new, and check how good the work is."
+      ]
+     },
+     {
+      "w": "Practise",
+      "q": [
+       "Make and apply again, in a wider range of situations."
+      ]
+     }
+    ]
+   },
+   {
+    "id": "ASK",
+    "what": "good questions",
+    "steps": [
+     {
+      "w": "Aim",
+      "q": [
+       "What am I really trying to find out?",
+       "What are my first ideas about this?"
+      ]
+     },
+     {
+      "w": "Scrutinise",
+      "q": [
+       "What data, information or evidence supports this?",
+       "What am I assuming, and what could disprove it?"
+      ]
+     },
+     {
+      "w": "Know more",
+      "q": [
+       "If this is true, what follows?",
+       "How might someone else see this?"
+      ]
+     }
+    ]
+   }
+  ],
+  "tunein": [
+   {
+    "id": "box",
+    "name": "Box breathing",
+    "ico": "wind",
+    "note": "Four counts in, hold, out, hold",
+    "keys": "breathe breathing"
+   },
+   {
+    "id": "grounding",
+    "name": "Grounding",
+    "ico": "eye",
+    "note": "4, 3, 2, 1: a quiet way to settle and refocus",
+    "keys": "senses",
+    "steps": [
+     "4 | things you can see",
+     "3 | things you can feel",
+     "2 | things you can smell",
+     "1 | thing you can taste"
+    ]
+   },
+   {
+    "id": "pmr",
+    "name": "Tense and release",
+    "ico": "people",
+    "note": "Progressive muscle relaxation, or PMR",
+    "keys": "pmr progressive muscle relaxation tension body",
+    "care": "Tense gently, and never to the point of pain. Skip any part that is sore or injured.",
+    "steps": [
+     "Hands | Make two tight fists | Let your fingers open",
+     "Shoulders | Lift your shoulders to your ears | Let your shoulders drop",
+     "Face | Scrunch up your whole face | Let your face go soft",
+     "Tummy | Pull your tummy in | Let your tummy go loose",
+     "Legs | Lift your feet and tighten your legs | Let your feet rest on the floor"
+    ]
+   },
+   {
+    "id": "listen",
+    "name": "Listening",
+    "ico": "chat",
+    "note": "Under a minute, with your eyes closed",
+    "keys": "mindful sounds quiet",
+    "steps": [
+     "Listen for a sound far away | Close your eyes. Let the sound come to you",
+     "Now, a sound close by | There is no need to name it",
+     "Now, your own breathing | Let it be as it is"
+    ]
+   }
+  ],
+  "grows": [
+   {
+    "id": "think",
+    "name": "Adaptive Thinkers",
+    "be": "To be critical, creative and user centric thinkers.",
+    "become": "To become discerning decision makers, inventive problem solvers and empathetic communicators."
+   },
+   {
+    "id": "learn",
+    "name": "Agile Learners",
+    "be": "To learn how to learn, how to live, and how to love.",
+    "become": "To become joyful explorers, purposeful navigators and reflective knowledge builders."
+   },
+   {
+    "id": "give",
+    "name": "Active Contributors",
+    "be": "To be driven, to serve and to add value.",
+    "become": "To become impactful changemakers, compassionate connectors and community builders."
+   }
+  ]
+ },
+ "letters": [],
+ "glossary": [
+  {
+   "t": "Parents Gateway",
+   "m": "The app that is our main channel to parents. Letters, announcements and consent forms reach you there; some need your acknowledgement and some need a response. If your child does not appear under Beatty Secondary School, call the General Office on 6256 9108. The Singpass Helpdesk is on 6643 0555.",
+   "k": "pg app set up login singpass helpdesk"
+  },
+  {
+   "t": "PLD",
+   "m": "Personal Learning Device. The school prescribed device that every secondary student owns under the National Digital Literacy Programme. At Beatty, it is an iPad with a pencil and keyboard case.",
+   "k": "ipad device tablet"
+  },
+  {
+   "t": "DMA",
+   "m": "Device Management Application. It is installed on the learning device to provide a safer digital environment. You choose among options for after school use through the Option Form, using Singpass.",
+   "k": "device settings sleep hours"
+  },
+  {
+   "t": "HBL",
+   "m": "Home Based Learning. Days when students learn from home, as part of blended learning: a mix of home based and in school activities, online and offline.",
+   "k": "home learning blended"
+  },
+  {
+   "t": "SEC",
+   "m": "Singapore Cambridge Secondary Education Certificate. From 2027, it replaces the N and O Level examinations. Students sit for each subject at G1, G2 or G3.",
+   "k": "national examination o level n level gce"
+  },
+  {
+   "t": "(TBC)",
+   "m": "To be confirmed. A date marked this way may still move.",
+   "k": "tentative date"
+  },
+  {
+   "t": "PES",
+   "m": "Parent Engagement Session. Held in Term 1 for Sec 1 and Sec 2 parents.",
+   "k": "meet teachers briefing"
+  },
+  {
+   "t": "PTM",
+   "m": "Parent Teacher Meeting. Held in Term 1 for Sec 3 and Sec 4/5 parents, and at the end of each semester, to speak with your child's Form Teachers about progress in school.",
+   "k": "meet teachers"
+  },
+  {
+   "t": "Full SBB",
+   "m": "Full Subject Based Banding. Your child learns in one form class of mixed strengths, and takes each subject at the level that suits them, G1, G2 or G3. That level can change over time.",
+   "k": "fsbb banding streams express normal"
+  },
+  {
+   "t": "G1, G2, G3",
+   "m": "The three subject levels under Full Subject Based Banding. A child can take different subjects at different levels.",
+   "k": "levels banding"
+  },
+  {
+   "t": "Posting Group",
+   "m": "Students enter secondary school through Posting Group 1, 2 or 3, based on the PSLE Score. It decides the level at which your child starts most subjects. It is a starting point only.",
+   "k": "pg1 pg2 pg3 psle"
+  },
+  {
+   "t": "CCA",
+   "m": "Co Curricular Activity. At the end of the graduating year, your child's attainment in CCA is recognised under LEAPS 2.0.",
+   "k": "cocurricular sports clubs uniformed groups"
+  },
+  {
+   "t": "LEAPS 2.0",
+   "m": "How attainment in CCA is recognised at graduation. It translates into bonus points that can be used for admission to Junior Colleges, Polytechnics and the Institute of Technical Education.",
+   "k": "cca bonus points"
+  },
+  {
+   "t": "NEXUS@BTY",
+   "m": "Our signature programme: a 4/5 year learning journey that connects every Beattyian to the world beyond the classroom.",
+   "k": "nexus signature programme"
+  },
+  {
+   "t": "NX101 and NX201",
+   "m": "The NEXUS@BTY modules for all students: NX101 Critical Cornerstones in Secondary 1, and NX201 Constructive Curiosities in Secondary 2.",
+   "k": "nexus modules"
+  },
+  {
+   "t": "NX301",
+   "m": "Internationalisation, a NEXUS@BTY module for selected Secondary 3 students: inquiry anchored in a discipline, carried out with international partners through exchanges. The work lasts for about 7 months, and is presented at the NEXUS@BTY Conference the following January.",
+   "k": "nexus exchange overseas"
+  },
+  {
+   "t": "NX302",
+   "m": "Industry Attachment, a NEXUS@BTY module for selected Secondary 3 students: they work on real projects, mentored over months by professionals. The work lasts for about 7 months, and is presented at the NEXUS@BTY Conference the following January.",
+   "k": "nexus attachment industry"
+  },
+  {
+   "t": "DREAM",
+   "m": "Our school values: Discipline, Resilience, Empathy, Adaptability and Mindfulness.",
+   "k": "values"
+  },
+  {
+   "t": "REACH",
+   "m": "The five words of our 2027 theme: Root, Explore, Aspire, Connect and Hope. Each term carries one or two of them.",
+   "k": "theme"
+  },
+  {
+   "t": "Spot, Stop, Swap",
+   "m": "The routine our students use before they respond: name the emotion, pause and calm down, then choose a better response.",
+   "k": "sss routine emotions"
+  },
+  {
+   "t": "VIA",
+   "m": "Values in Action. The service project each level takes on.",
+   "k": "service community"
+  },
+  {
+   "t": "ECG",
+   "m": "Education and Career Guidance. The ECG Counsellor knows the routes after secondary school.",
+   "k": "career counsellor"
+  },
+  {
+   "t": "PSG",
+   "m": "Parent Support Group. A group of parents who believe that a thriving school community is built on the involvement and support of parents. There is no membership fee.",
+   "k": "parents volunteer"
+  }
+ ]
+}
