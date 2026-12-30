@@ -8,12 +8,12 @@
 //
 // Pure: no DOM, no storage.
 
-import { reach } from './reach.js?v=7.5';
-import { evalPlan, subjectsForYear, moreSubjects } from './years.js?v=7.5';
-import { project } from './project.js?v=7.5';
-import { advise } from './advice.js?v=7.5';
-import { report } from './grades.js?v=7.5';
-import { startLevels, hmtlEligible } from './psle.js?v=7.5';
+import { reach } from './reach.js?v=7.6';
+import { evalPlan, subjectsForYear, moreSubjects } from './years.js?v=7.6';
+import { project } from './project.js?v=7.6';
+import { advise } from './advice.js?v=7.6';
+import { report } from './grades.js?v=7.6';
+import { startLevels, hmtlEligible } from './psle.js?v=7.6';
 
 const LV = ['G1', 'G2', 'G3'];
 // SEC language that has no place in Sec 1 and 2 advice. The horizon line is
@@ -253,8 +253,8 @@ export function policySweep(ctx, g, psleRules) {
 
 // ---- v5: the goal engine and share links ----------------------------------
 
-import { sectorsFor, placesFor, familiesFor, familyRules, goalReach, goalMoves, workBack } from './goal.js?v=7.5';
-import { encodePacket, decodePacket } from './packet.js?v=7.5';
+import { sectorsFor, placesFor, familiesFor, familyRules, goalReach, goalMoves, workBack } from './goal.js?v=7.6';
+import { encodePacket, decodePacket } from './packet.js?v=7.6';
 
 export function v5Sweep(ctx, data) {
   const fails = [];

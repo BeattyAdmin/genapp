@@ -22,10 +22,10 @@
 // printed handout always reproduces it. Old links to the parent and
 // counsellor tabs open What changed.
 
-import { getState, YEARS } from '../state.js?v=7.5';
-import { esc, onAction } from '../ui/dom.js?v=7.5';
-import { decorate } from '../ui/glossary.js?v=7.5';
-import { icon } from '../ui/icons.js?v=7.5';
+import { getState, YEARS } from '../state.js?v=7.6';
+import { esc, onAction } from '../ui/dom.js?v=7.6';
+import { decorate } from '../ui/glossary.js?v=7.6';
+import { icon } from '../ui/icons.js?v=7.6';
 
 const PAGES = [
   { id: 'changed', label: 'What changed', k: 'New to subject levels?', h1: 'What changed' },

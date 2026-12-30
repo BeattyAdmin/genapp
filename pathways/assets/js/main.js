@@ -18,18 +18,18 @@
 // live region that exists from boot, and manage scroll. A screen never
 // touches the address bar; the address bar always reproduces the screen.
 
-import { loadAll, ensureData, topUp, MODE_DATA, BUILD, have } from './data-loader.js?v=7.5';
+import { loadAll, ensureData, topUp, MODE_DATA, BUILD, have } from './data-loader.js?v=7.6';
 import {
   getState, subscribe, setMode, setYear, YEARS, isGuest, reconcile, setSound, MODES, setEffective, setFamilies, toggleAction, markStart, setAllSubjects, setWordStyle, setBigText, isExploring, startExplore, endExplore, resetChoices, resetParts,
-} from './state.js?v=7.5';
-import { effective } from './engine/years.js?v=7.5';
-import { runStrip } from './ui/yearstrip.js?v=7.5';
-import { t } from './ui/labels.js?v=7.5';
-import { esc, onAction } from './ui/dom.js?v=7.5';
-import { openSheet, close as closeSheet, isOpen as sheetIsOpen } from './ui/sheet.js?v=7.5';
-import { initGlossary, bindGlossary, openFullList } from './ui/glossary.js?v=7.5';
-import { icon } from './ui/icons.js?v=7.5';
-import { cue, setMutePredicate } from './sound.js?v=7.5';
+} from './state.js?v=7.6';
+import { effective } from './engine/years.js?v=7.6';
+import { runStrip } from './ui/yearstrip.js?v=7.6';
+import { t } from './ui/labels.js?v=7.6';
+import { esc, onAction } from './ui/dom.js?v=7.6';
+import { openSheet, close as closeSheet, isOpen as sheetIsOpen } from './ui/sheet.js?v=7.6';
+import { initGlossary, bindGlossary, openFullList } from './ui/glossary.js?v=7.6';
+import { icon } from './ui/icons.js?v=7.6';
+import { cue, setMutePredicate } from './sound.js?v=7.6';
 
 const app = document.getElementById('app');
 const params = new URLSearchParams(location.search);

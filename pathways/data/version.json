@@ -3,8 +3,16 @@
   "purpose": "Version stamp and release notes, shown in the what changed sheet.",
   "note": "The version must mirror index.html's app-version meta tag; verify.mjs enforces it."
  },
- "version": "7.5",
+ "version": "7.6",
  "releases": [
+  {
+   "version": "7.6",
+   "date": "2026-12-30",
+   "head": "New address",
+   "changes": [
+    "The plan card you share now shows this site's address: beattyadmin.github.io/genapp/pathways.html."
+   ]
+  },
   {
    "version": "7.5",
    "date": "2026-11-19",

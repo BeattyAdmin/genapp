@@ -7,7 +7,7 @@
 //
 // Focus is trapped while open and returned to whatever opened it.
 
-import { el, onAction } from './dom.js?v=7.5';
+import { el, onAction } from './dom.js?v=7.6';
 
 let dlg = null;
 let body = null;

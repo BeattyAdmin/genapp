@@ -5,8 +5,8 @@
 // they carry the explanation load for the weakest readers, so cutting them
 // hardest would cut exactly the students they exist for.
 
-import { esc, onAction } from './dom.js?v=7.5';
-import { openSheet } from './sheet.js?v=7.5';
+import { esc, onAction } from './dom.js?v=7.6';
+import { openSheet } from './sheet.js?v=7.6';
 
 let terms = [];
 let byTerm = new Map();
