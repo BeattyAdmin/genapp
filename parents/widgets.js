@@ -375,7 +375,7 @@
   function recordings() {
     if (!('IntersectionObserver' in window)) return;
     const io = new IntersectionObserver(es => es.forEach(e => { const v = e.target; if (e.isIntersecting && allowed && !v.dataset.held) v.play().catch(() => {}); else if (!e.isIntersecting && !v.paused) { v.dataset.auto = 1; v.pause(); } }), { threshold: .5 });
-    document.querySelectorAll('video.howvid').forEach(v => { v.muted = true; v.onpause = () => { if (!v.dataset.auto && !v.ended) v.dataset.held = 1; delete v.dataset.auto; }; v.onplay = () => { delete v.dataset.held; }; io.observe(v); });
+    document.querySelectorAll('video.howvid').forEach(v => { v.muted = true; const b = v.parentNode.querySelector('.wfpause'), say = () => { if (b) { b.classList.toggle('off', v.paused); b.setAttribute('aria-label', v.paused ? 'Play the film' : 'Pause the film'); } }; v.onpause = () => { say(); if (!v.dataset.auto && !v.ended) v.dataset.held = 1; delete v.dataset.auto; }; v.onplay = () => { say(); delete v.dataset.held; }; io.observe(v); });
     live.push(() => io.disconnect());
   }
   function howto(el, key) { film(el, 'howto:' + key); }
@@ -413,7 +413,7 @@
     code: 'M8 8l-4 4 4 4M16 8l4 4-4 4M13.500 5l-3 14',
     cart: 'M3 4h2l2.500 11h10l2-8H6.500M9 20a1 1 0 1 0 0-2 1 1 0 0 0 0 2zM17 20a1 1 0 1 0 0-2 1 1 0 0 0 0 2z',
     settings: 'M4 7h10M18 7h2M4 17h2M10 17h10M16 9.500a2.500 2.500 0 1 0 0-5 2.500 2.500 0 0 0 0 5zM8 19.500a2.500 2.500 0 1 0 0-5 2.500 2.500 0 0 0 0 5z',
-    tool: 'M14.500 6a4 4 0 0 0 5 5l-9 9a2.100 2.100 0 0 1-3-3l9-9a4 4 0 0 0-2-2z',
+    tool: 'M20.500 6.500 17 10l-3-3 3.500-3.500a5.500 5.500 0 0 0-7 7L4 17a2.100 2.100 0 0 0 3 3l6.500-6.500a5.500 5.500 0 0 0 7-7z',
     search: 'M10.500 17a6.500 6.500 0 1 0 0-13 6.500 6.500 0 0 0 0 13zM15.500 15.500l5 5',
     shield: 'M12 3l8 3v6c0 5-3.500 8-8 9-4.500-1-8-4-8-9V6zM9 12l2.500 2.500L15.500 10',
     home: 'M3 11l9-7 9 7M5.500 9.500V20h13V9.500M10 20v-6h4v6',
@@ -427,6 +427,19 @@
     hands: 'M12 8a3 3 0 1 0-6 0c0 3 6 6 6 6s6-3 6-6a3 3 0 1 0-6 0M4 16l4 4h8l4-4'
   };
   Object.assign(IC, {
+    head: 'M8.500 21v-3.600C5.900 16 4.300 13.700 4.300 10.900A7.400 7.400 0 0 1 11.700 3.500c4 0 6.900 2.700 7.300 6.300l1.600 3.200c.2.500-.1.900-.6.900H19v2.300a2 2 0 0 1-2 2h-2.500V21M10.200 12.600v-1.400a2.700 2.700 0 1 1 3 0v1.400zM10.600 14.800h2.200',
+    hand: 'M17 11V6.500a1.600 1.600 0 0 0-3.200 0M13.800 10.500V4.800a1.600 1.600 0 0 0-3.200 0M10.600 10.500V5.300a1.600 1.600 0 0 0-3.200 0V14M17 9.500a1.600 1.600 0 0 1 3.200 0V14.500a6.500 6.500 0 0 1-6.500 6.500h-1.400c-2.200 0-3.700-.7-5-2L3.600 15.500a1.600 1.600 0 0 1 2.300-2.300L7.400 14.700',
+    target: 'M12 21a9 9 0 1 0 0-18 9 9 0 0 0 0 18zM12 16.500a4.500 4.500 0 1 0 0-9 4.500 4.500 0 0 0 0 9zM12 12v.010',
+    group: 'M9 11a3.200 3.200 0 1 0 0-6.400A3.200 3.200 0 0 0 9 11zM3 19.500a6 6 0 0 1 12 0M15.500 4.900a3.200 3.200 0 0 1 0 5.900M17.300 14.200a6 6 0 0 1 3.700 5.300',
+    tent: 'M12 5 3 20h18zM12 5l-1.500-2M12 5l1.500-2M12 12l-4 8M12 12l4 8',
+    mountain: 'M2.500 19.500 9.500 6l7 13.500zM13.700 14 16.200 9.500l5.300 10h-5M7.200 10.500l2.300 1.700 2.300-1.700',
+    school: 'M4 20V10l8-5 8 5v10zM10 20v-5h4v5M12 5V2.500h3.500M7.500 13v.5M16.500 13v.5',
+    houses: 'M2.500 20v-7L7 9l4.500 4v7zM11.500 20V9.500L16.500 5l5 4.500V20zM6 20v-3h2v3M15.500 20v-4h2v4',
+    compass: 'M12 21a9 9 0 1 0 0-18 9 9 0 0 0 0 18zM15.800 8.200l-2.300 5.300-5.300 2.300 2.300-5.300z',
+    work: 'M3.500 8h17v11.500h-17zM8.500 8V5h7v3M3.500 13h17M12 12v2',
+    phone: 'M7.500 3h9v18h-9zM11 18h2',
+    lock: 'M5.500 11h13v9.500h-13zM8.500 11V7.500a3.500 3.500 0 0 1 7 0V11M12 15v2',
+    shirt: 'M9 4 4 6.500 5.500 11 7.500 10.300V20h9v-9.700l2 .7L20 6.500 15 4M9 4c.8 3 5.200 3 6 0',
     pen: 'M4 20l1-4L16 5l3 3L8 19zM14 7l3 3',
     sun: 'M12 16a4 4 0 1 0 0-8 4 4 0 0 0 0 8zM12 3v2M12 19v2M3 12h2M19 12h2M5.6 5.6 7 7M17 17l1.4 1.4M18.4 5.6 17 7M7 17l-1.4 1.4',
     swap: 'M4 8h15l-3.500-3.500M20 16H5l3.500 3.500',
@@ -449,7 +462,7 @@
     levels: () => `${[0, 1, 2].map(i => `<rect class="bar lv${i + 1}" x="${70 + i * 80}" y="${68 - i * 22}" width="60" height="${22 + i * 22}" rx="8" style="--i:${i}"/><text x="${100 + i * 80}" y="${84 - i * 11}" text-anchor="middle">G${i + 1}</text>`).join('')}<g class="hop">${bee(100, 50)}</g>`,
     baskets: () => `${[0, 1, 2, 3].map(i => `<path class="bk" d="M${42 + i * 76} 58h52l-6 30h-40z"/><circle class="drop lv${i % 3 + 1}" cx="${68 + i * 76}" cy="20" r="9" style="--i:${i}"/>`).join('')}`,
     world: () => `<circle class="orb" cx="180" cy="50" r="38"/><ellipse class="ring" cx="180" cy="50" rx="38" ry="13"/><ellipse class="ring r2" cx="180" cy="50" rx="13" ry="38"/><circle class="sat" cx="180" cy="50" r="5"/><circle class="sat s2" cx="180" cy="50" r="4"/>${[0, 1, 2].map(i => `<circle class="ping" cx="190" cy="56" r="4" style="--i:${i}"/>`).join('')}<circle cx="190" cy="56" r="4" fill="#FFE200"/>`,
-    stairs: () => `${[0, 1, 2, 3].map(i => `<rect class="bar step" x="${60 + i * 62}" y="${74 - i * 17}" width="62" height="${18 + i * 17}" style="--i:${i}"/><text x="${91 + i * 62}" y="${88 - i * 17 + (i * 17) / 2}" text-anchor="middle">Sec ${i > 2 ? '4/5' : i + 1}</text>`).join('')}<g class="climb">${bee(0, 0)}</g>`,
+    stairs: () => `${[0, 1, 2, 3].map(i => `<rect class="bar step" x="${60 + i * 62}" y="${66 - i * 14}" width="62" height="${26 + i * 14}" style="--i:${i}"/><text class="fg" x="${91 + i * 62}" y="${77 - i * 14}" text-anchor="middle">${['Grow', 'Goal', 'Glow', 'Go'][i]}</text><text x="${91 + i * 62}" y="${87 - i * 14}" text-anchor="middle">Sec ${i > 2 ? '4/5' : i + 1}</text>`).join('')}<g class="climb">${bee(0, 0)}</g>`,
     play: () => `<circle class="bounce" cx="80" cy="30" r="13"/><path class="shade" d="M62 92h36"/><g class="sway"><path class="note" d="M170 78V34l34-8v42"/><circle class="nh" cx="162" cy="78" r="8"/><circle class="nh" cx="196" cy="68" r="8"/></g><path class="pole" d="M270 92V18"/><path class="wave" d="M270 20c18-10 28 10 48 0v30c-20 10-30-10-48 0z"/>`,
     tablet: () => `<rect class="slab" x="110" y="14" width="140" height="74" rx="9"/><path class="ink" d="M128 66c14-30 26 10 40-12s22 4 34-10 20 6 30-8" pathLength="1"/><g class="pen"><path d="M0 0l8-20 6 2-8 20z" fill="#FFE200"/></g>`,
     care: () => `<circle class="pp" cx="140" cy="40" r="11"/><path class="pp" d="M120 86a20 20 0 0 1 40 0"/><circle class="pp" cx="222" cy="46" r="8"/><path class="pp" d="M207 86a15 15 0 0 1 30 0"/><path class="beat" d="M181 44s-11-7-11-15a6 6 0 0 1 11-3 6 6 0 0 1 11 3c0 8-11 15-11 15z"/>`

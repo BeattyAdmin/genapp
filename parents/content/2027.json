@@ -1,8 +1,8 @@
 {
  "meta": {
   "year": 2027,
-  "build": "1.34",
-  "updated": "2026-12-29",
+  "build": "1.42",
+  "updated": "2026-12-31",
   "theme": [
    "Deepening Connections",
    "Inspiring Possibilities"
@@ -38,7 +38,7 @@
    },
    {
     "name": "The seven large bees and four smaller ones",
-    "text": "They mark our 74th year: each Beattyian at work, carrying what we learn from one to another.",
+    "text": "Each Beattyian at work, carrying what we learn from one to another.",
     "ico": "bee"
    },
    {
@@ -57,6 +57,10 @@
   "idea": {
    "head": "We reach. We do not grasp.",
    "text": "To grasp is to hold a thing and make it ours. To reach is to stand on firm ground and stretch towards what we do not yet have, and we do it with one another."
+  },
+  "terms": {
+   "url": "https://www.moe.gov.sg/news/press-releases/20260714-school-terms-and-holidays-for-2027",
+   "label": "MOE school terms and holidays for 2027"
   }
  },
  "heart": [
@@ -634,7 +638,7 @@
   {
    "d": "2027-01-07",
    "t": "NEXUS@BTY Conference",
-   "c": "learning",
+   "c": "event",
    "lv": [
     3,
     4,
@@ -645,7 +649,7 @@
   {
    "d": "2027-01-07",
    "t": "Polytechnic open house visits",
-   "c": "learning",
+   "c": "event",
    "lv": [
     4,
     5
@@ -675,7 +679,7 @@
   {
    "d": "2027-01-27",
    "t": "Experience ITE visit, Sec 3 G2",
-   "c": "learning",
+   "c": "event",
    "lv": [
     3
    ],
@@ -689,7 +693,7 @@
   },
   {
    "d": "2027-01-29",
-   "t": "Sec 3 Parent Teacher Meeting",
+   "t": "Sec 3 Parent Engagement Session",
    "c": "parents",
    "lv": [
     3
@@ -733,7 +737,7 @@
    "d": "2027-02-15",
    "e": "2027-02-26",
    "t": "Mother Tongue Fortnight",
-   "c": "learning"
+   "c": "event"
   },
   {
    "d": "2027-02-19",
@@ -747,19 +751,13 @@
    "n": "Details reach you through Parents Gateway nearer the date."
   },
   {
-   "d": "2027-02-20",
-   "t": "Founders' Day celebration",
-   "c": "event",
-   "n": "Held in person, on a Saturday. Details reach you through Parents Gateway nearer the date."
-  },
-  {
    "d": "2027-02-26",
    "t": "Home Based Learning Day 2",
    "c": "hbl"
   },
   {
    "d": "2027-03-05",
-   "t": "Sec 4/5 Parent Teacher Meeting",
+   "t": "Sec 4/5 Parent Engagement Session",
    "c": "parents",
    "lv": [
     4,
@@ -783,7 +781,7 @@
   {
    "d": "2027-03-11",
    "t": "Learning devices (PLD) reach Sec 1 students",
-   "c": "learning",
+   "c": "event",
    "lv": [
     1
    ],
@@ -812,7 +810,7 @@
    "d": "2027-03-22",
    "e": "2027-03-25",
    "t": "Level Activities Week",
-   "c": "learning",
+   "c": "event",
    "n": "Each level has its own programme. Details reach you through Parents Gateway nearer the date."
   },
   {
@@ -832,7 +830,7 @@
   {
    "d": "2027-04-13",
    "t": "Early Admissions Exercise (EAE) workshop",
-   "c": "learning",
+   "c": "event",
    "lv": [
     4,
     5
@@ -892,7 +890,7 @@
   {
    "d": "2027-05-04",
    "t": "Learning device training for Sec 1",
-   "c": "learning",
+   "c": "event",
    "lv": [
     1
    ],
@@ -901,7 +899,7 @@
   {
    "d": "2027-05-12",
    "t": "Sec 3 NRIC registration",
-   "c": "learning",
+   "c": "event",
    "lv": [
     3
    ],
@@ -913,7 +911,7 @@
    "d": "2027-05-12",
    "e": "2027-05-21",
    "t": "Sec 1 and 2 health screening",
-   "c": "learning",
+   "c": "event",
    "lv": [
     1,
     2
@@ -936,14 +934,14 @@
    "d": "2027-05-24",
    "e": "2027-05-28",
    "t": "Level Activities Week",
-   "c": "learning",
+   "c": "event",
    "n": "Each level has its own programme. Details reach you through Parents Gateway nearer the date."
   },
   {
    "d": "2027-05-24",
    "e": "2027-05-28",
    "t": "Sec 3 OBS",
-   "c": "learning",
+   "c": "event",
    "lv": [
     3
    ],
@@ -972,7 +970,7 @@
    "d": "2027-05-31",
    "e": "2027-06-03",
    "t": "Sec 4/5 academic support",
-   "c": "learning",
+   "c": "event",
    "lv": [
     4,
     5
@@ -983,21 +981,21 @@
    "d": "2027-05-31",
    "e": "2027-06-04",
    "t": "NEXUS@BTY trip to Bali",
-   "c": "learning",
+   "c": "event",
    "n": "For students who have been selected."
   },
   {
    "d": "2027-06-17",
    "e": "2027-06-26",
    "t": "NEXUS@BTY trip to New Zealand",
-   "c": "learning",
+   "c": "event",
    "n": "For students who have been selected."
   },
   {
    "d": "2027-06-22",
    "e": "2027-06-23",
    "t": "Sec 4/5 academic support",
-   "c": "learning",
+   "c": "event",
    "lv": [
     4,
     5
@@ -1014,7 +1012,7 @@
    "d": "2027-06-29",
    "e": "2027-06-30",
    "t": "Sec 2 HPV vaccination",
-   "c": "learning",
+   "c": "event",
    "lv": [
     2
    ],
@@ -1051,7 +1049,7 @@
   {
    "d": "2027-07-13",
    "t": "Experience ITE visit, Sec 2 G1",
-   "c": "learning",
+   "c": "event",
    "lv": [
     2
    ],
@@ -1175,7 +1173,7 @@
    "d": "2027-09-06",
    "e": "2027-09-08",
    "t": "Science practicals and academic support",
-   "c": "learning",
+   "c": "event",
    "lv": [
     4,
     5
@@ -1305,7 +1303,7 @@
    "d": "2027-10-04",
    "e": "2027-10-08",
    "t": "Blocked Consultations",
-   "c": "learning",
+   "c": "event",
    "lv": [
     4,
     5
@@ -1323,7 +1321,7 @@
    "d": "2027-10-14",
    "e": "2027-10-21",
    "t": "End of Year Examination review",
-   "c": "learning",
+   "c": "event",
    "lv": [
     1,
     2,
@@ -1353,7 +1351,7 @@
    "d": "2027-10-25",
    "e": "2027-10-29",
    "t": "Level Activities Week",
-   "c": "learning",
+   "c": "event",
    "n": "Each level has its own programme. Details reach you through Parents Gateway nearer the date."
   },
   {
@@ -1385,7 +1383,7 @@
    "d": "2027-11-01",
    "e": "2027-11-05",
    "t": "Full SBB Bridging for Sec 1 and 2",
-   "c": "learning",
+   "c": "event",
    "lv": [
     1,
     2
@@ -1395,7 +1393,7 @@
    "d": "2027-11-01",
    "e": "2027-11-05",
    "t": "Social Emotional Learning for Sec 1 to 3",
-   "c": "learning",
+   "c": "event",
    "lv": [
     1,
     2,
@@ -1406,7 +1404,7 @@
    "d": "2027-11-01",
    "e": "2027-11-08",
    "t": "Sec 3 Headstart Programme",
-   "c": "learning",
+   "c": "event",
    "lv": [
     3
    ],
@@ -1416,7 +1414,7 @@
    "d": "2027-11-09",
    "e": "2027-11-15",
    "t": "NEXUS@BTY overseas trips",
-   "c": "learning",
+   "c": "event",
    "n": "For students who have been selected."
   },
   {
@@ -1471,7 +1469,7 @@
   {
    "name": "Attendance and school hours",
    "ico": "clock",
-   "note": "Absence, visiting, phones, lockers, attire"
+   "note": "Absence, odd and even weeks, phones, attire"
   },
   {
    "name": "Getting to school",
@@ -1590,23 +1588,28 @@
    "id": "decal",
    "q": "Drive my child into school",
    "where": "Car decal application",
-   "a": "The decal is not transferable and is not a parking label. Observe speed limits, follow the traffic marshals, avoid unnecessary honking, and use the designated points. At dismissal, please pick your child up at Blk 200 for their safety.",
+   "a": "We issue the decal through your child. It is not transferable and is not a parking label. Observe speed limits, follow the traffic marshals, avoid unnecessary honking, and use the designated points. At dismissal, please pick your child up at Blk 200 for their safety.",
    "keys": "car decal drive drop off pick up parking gate",
    "steps": [
-    "Parents Gateway | Open the Term 1 letter | Open the Term 1 letter on Parents Gateway.",
-    "Car decal application | Apply through the link | Apply through its car decal link.",
-    "School gate | Drive in with the decal | Only vehicles with the current Beatty Secondary car decal are allowed into the school."
+    "Car decal form | Open the 2027 form | Open the 2027 car decal form. The button is just below this film.",
+    "Car decal form | Apply | Fill in the form and send it in.",
+    "Your child | Look out for the decal | We will issue the decal through your child.",
+    "School gate | Drive in with the decal | Only vehicles with the 2027 Beatty Secondary car decal are allowed into the school."
    ],
    "done": "The decal is not transferable and is not a parking label. At dismissal, please pick your child up at Blk 200.",
-   "g": "Getting to school"
+   "g": "Getting to school",
+   "url": "https://go.gov.sg/btycardecals2027",
+   "label": "Apply for a 2027 car decal"
   },
   {
    "id": "cycle",
    "q": "Let my child cycle to school",
-   "where": "General Office",
-   "a": "The school does not encourage cycling to school. If your child intends to cycle, they must wear a helmet, be competent in safe cycling and know the cycling rules. Collect the Parent's Acknowledgement Form from the General Office and submit it by 31 January.",
+   "where": "Student cyclist form",
+   "a": "For safety, we do not encourage students to cycle to school. If your child intends to, complete the student cyclist form before they start. Every student cyclist must wear a protective helmet, be competent in safe cycling and know the cycling rules.",
    "keys": "bicycle bike cycle helmet",
-   "g": "Getting to school"
+   "g": "Getting to school",
+   "url": "https://go.gov.sg/btystudentcyclist",
+   "label": "Open the student cyclist form"
   },
   {
    "id": "visit",
@@ -1620,9 +1623,19 @@
    "id": "claim",
    "q": "Make an insurance claim after an accident",
    "where": "MOE Group Personal Accident insurance",
-   "a": "The insurance covers accidents during school hours, school related activities, and travel directly to and from school, subject to claim limits. Seeking treatment at public healthcare institutions is strongly recommended. Annex B of the Term 1 letter on Parents Gateway has the coverage details and the online claim procedure.",
-   "keys": "insurance accident claim gpa injury hospital",
-   "g": "Money and insurance"
+   "a": "The insurance covers accidents in school, at school activities, and on the way between home and either, up to the claim limits.",
+   "keys": "insurance accident claim gpa injury hospital income receipts doctor clinic hurt fall annex b fact sheet",
+   "g": "Money and insurance",
+   "steps": [
+    "Clinic | See a doctor | See a doctor within 30 days. We strongly recommend a polyclinic or a public hospital.",
+    "Clinic | Pay, and keep the receipts | Pay first, and keep every tax invoice and receipt.",
+    "School | Tell the school | Tell the school. We submit an incident report for every claim.",
+    "Claims website | Claim online | Claim online as soon as possible, within 365 days of the accident. Upload the receipts."
+   ],
+   "done": "A confirmation comes by email. For later bills, submit a follow up claim.",
+   "url": "https://studentgpa.incomegroupins.com.sg",
+   "label": "Open the claims website",
+   "guide": "insurance"
   },
   {
    "id": "aa",
@@ -1630,7 +1643,9 @@
    "where": "School website, then through the school",
    "a": "The Singapore Examinations and Assessment Board grants access arrangements to candidates with specific physical and learning disabilities, without compromising what the examination assesses. They are subject to approval and to professional documentation submitted through the school. The school website links to the types, requirements and deadlines.",
    "keys": "access arrangements seab special needs exam support aa",
-   "g": "Learning and examinations"
+   "g": "Learning and examinations",
+   "url": "https://www.beattysec.moe.edu.sg/resources/for-students-and-parents/",
+   "label": "Open the school website for parents"
   },
   {
    "id": "calendar",
@@ -1663,7 +1678,7 @@
    "g": "Talking with the school",
    "t": "Parent Engagement Sessions and Parent Teacher Meetings",
    "b": [
-    "In Term 1, we meet Sec 1 and Sec 2 parents at a Parent Engagement Session, and Sec 3 and Sec 4/5 parents at a Parent Teacher Meeting. A Parent Teacher Meeting follows at the end of each semester. They are an opportunity to speak with your child's Form Teachers about progress in school.",
+    "In Term 1, every level has a Parent Engagement Session. A Parent Teacher Meeting follows at the end of each semester. They are an opportunity to speak with your child's Form Teachers about progress in school.",
     "The dates are in the Calendar, under For parents. The details reach you through Parents Gateway."
    ],
    "k": "ptm pes meeting engagement form teacher"
@@ -1687,21 +1702,55 @@
   },
   {
    "g": "Learning and examinations",
+   "t": "Learn to Live, Learn to Learn: how the year starts",
+   "b": [
+    "Learn to Live: students learn tuning in and journalling, which help them to manage their emotions and to be ready for learning each day.",
+    "Learn to Learn: students learn the three essentials of a proactive learner, Prepare, Participate and Process. They are taught how to make notes, to map concepts and to think about their own learning.",
+    "Both begin in the first week of Term 1. Year Heads have sent the details through Parents Gateway."
+   ],
+   "k": "tuning in journalling journal start right week 1 note making concept map metacognition"
+  },
+  {
+   "g": "Learning and examinations",
    "t": "No Mid Year Examinations: how progress is reported",
    "b": [
     "There are no Mid Year Examinations at any level. Term schedules and timetabling now place greater emphasis on a holistic and balanced education: life skills, character, a sense of citizenry and leadership.",
-    "Your child's performance and progress are captured in Progress Reports and Semestral Reports (Mid Year and End of Year)."
+    "By Week 4 of Term 1, students in Sec 1 to 5 receive the assessment plans and schedules for the term.",
+    "The Term 1 Progress Report is sent electronically on the first day of Term 2, and the Term 3 Progress Report on the first day of Term 4. Semestral Reports follow at Mid Year and End of Year."
    ],
-   "k": "exam mid year report results progress assessment semestral"
+   "k": "exam mid year report results progress assessment semestral assessment plan schedule report card"
   },
   {
    "g": "Learning and examinations",
    "t": "Blended learning and Home Based Learning days",
    "b": [
     "Blended learning is a mix of home based and in school activities, online and offline. It develops your child's ability to be self regulated and self directed.",
+    "It starts in Week 4, from 25 January, for Sec 1 to 5. Students use the Singapore Student Learning Space and a learning device. Sec 1 students do not need a device to start; we will send the purchase details separately.",
+    "On these days, please help your child to wake up early, take breaks and move around, and use the time well.",
     "The days for 2027 are in the Calendar, under Home learning."
    ],
    "k": "hbl home based learning bl sls teams"
+  },
+  {
+   "g": "Attendance and school hours",
+   "t": "Is it an odd or an even week?",
+   "week": true,
+   "b": [
+    "The timetable alternates between odd and even weeks. Every term opens on Week 1, an odd week, and the weeks take turns from there.",
+    "The Calendar shows it above each week of the month, and the home page shows it for today. When a day follows the timetable of another week, the Calendar lists it as a timetable swap."
+   ],
+   "k": "odd even week timetable which week number alternate"
+  },
+  {
+   "g": "Attendance and school hours",
+   "t": "School terms and holidays",
+   "b": [
+    "The year has four terms of 10 weeks each. There is a week of holidays in March and in September, and four weeks in June.",
+    "The dates are in the Calendar, and follow the ones that MOE has published."
+   ],
+   "url": "https://www.moe.gov.sg/news/press-releases/20260714-school-terms-and-holidays-for-2027",
+   "label": "MOE school terms and holidays for 2027",
+   "k": "term dates vacation break march june september december public holiday moe"
   },
   {
    "g": "Attendance and school hours",
@@ -1767,7 +1816,9 @@
     "The Kerb Drill: look right, look left, look right again; make sure all vehicles have stopped; raise a hand; cross briskly.",
     "Riders of e scooters under 16 must be supervised by an adult of at least 21. It is an offence to hold and use a mobile device while riding a bicycle or power assisted bicycle."
    ],
-   "k": "road traffic crossing kerb drill scooter pmd"
+   "k": "road traffic crossing kerb drill scooter pmd cyclist cycling cycle bicycle tips traffic police",
+   "url": "https://www.police.gov.sg/knowledge-hub/traffic/road-safety-tips/road-safety-tips-for-cyclists",
+   "label": "Traffic Police tips for cyclists"
   },
   {
    "g": "Money and insurance",
@@ -1781,6 +1832,7 @@
    "g": "Money and insurance",
    "t": "Canteen prices and paying for food",
    "b": [
+    "A standard wholesome rice or noodle meal costs $3.00 on average, and some options are slightly more. We will keep working with our vendors on quality and sustainable pricing.",
     "Students can tap and pay with their School Smart Card or EZ Link card. You may also apply for the POSB Smart Buddy card or watch, which lets you set an allowance and guide your child in spending and saving. Cash is still accepted.",
     "For students on MOE or school based Financial Assistance Schemes, meal subsidies are provided in the School Smart Card or the POSB Smart Buddy Card."
    ],
@@ -1798,14 +1850,14 @@
  "voices": [],
  "library": [
   {
-   "title": "Welcome to Beatty 2027",
+   "title": "2027 Term 1 Assembly",
    "kind": "html",
    "src": "media/2027/welcome-assembly.html",
    "for": "child",
    "term": 1,
-   "note": "The slides for our first assembly: five ordinary moments, and what it means to be rooted. Use the arrow keys or tap to move through it, then ask your child which moment stayed with them.",
+   "note": "The slides for our first assembly: five ordinary moments, and what it means to be rooted. Tap to move through it, or use the arrow keys, then ask your child which moment stayed with them.",
    "label": "Slides from assembly",
-   "short": "First assembly slides"
+   "short": "2027 Term 1 Assembly"
   },
   {
    "title": "Paths",
@@ -1814,6 +1866,15 @@
    "for": "child",
    "note": "Our planning tool for subjects and the roads they open. Try it with your child. It is private: nothing is sent to the school.",
    "label": "Planning tool"
+  },
+  {
+   "title": "Student insurance fact sheet, 2027",
+   "kind": "pdf",
+   "src": "media/2027/insurance-fact-sheet.pdf",
+   "for": "school",
+   "note": "The full cover, limits and conditions of the MOE Group Personal Accident insurance.",
+   "label": "Fact sheet",
+   "within": "insurance"
   }
  ],
  "guides": [
@@ -1844,15 +1905,15 @@
     "[Read the learning device guide](#guide/device)",
     "# Know the school day | clock",
     "{film:phones}",
-    "* Attendance is compulsory. Every absence needs a valid reason, with a medical certificate or a parent's letter. Up to five parent's letters are accepted each semester, each excusing one day.",
-    "* Mobile phones and smartwatches are not used during school hours. Phones go into the class handphone lockers from the start to the end of the day.",
-    "* Valuables stay in lockers. A good padlock or number lock is needed; these are sold at the school bookshop.",
-    "* School attire is worn properly. The full rules are in the Student Handbook.",
+    "+ calendar | Attendance is compulsory. Every absence needs a valid reason, with a medical certificate or a parent's letter. Up to five parent's letters are accepted each semester, each excusing one day.",
+    "+ phone | Mobile phones and smartwatches are not used during school hours. Phones go into the class handphone lockers from the start to the end of the day.",
+    "+ lock | Valuables stay in lockers. A good padlock or number lock is needed; these are sold at the school bookshop.",
+    "+ shirt | School attire is worn properly. The full rules are in the Student Handbook.",
     "> In an emergency during curriculum time, call the General Office on 6256 9108.",
     "# See how progress is shared | chart",
     "There are no Mid Year Examinations at any level. We place greater emphasis on a holistic and balanced education: life skills, character, a sense of citizenry and leadership.",
     "~ Progress Reports > Semestral Report, Mid Year > Semestral Report, End of Year",
-    "In Term 1, we meet Sec 1 and Sec 2 parents at a Parent Engagement Session, and Sec 3 and Sec 4/5 parents at a Parent Teacher Meeting. A Parent Teacher Meeting follows at the end of each semester. The dates are in the Calendar.",
+    "In Term 1, every level has a Parent Engagement Session. A Parent Teacher Meeting follows at the end of each semester. The dates are in the Calendar.",
     "# Know who to speak to | chat",
     "{film:speak}",
     "1. About learning or how your child is settling in | Email the Form Teacher or subject teacher. Addresses are on the school website.",
@@ -1997,9 +2058,9 @@
     "{grows}",
     "# Three conditions in every NEXUS experience | eye",
     "Students grow most when they learn alongside, and receive feedback from, communities beyond school.",
-    "1. An authentic audience | Students present their work to people who care about the outcome: industry professionals, international peers, local communities and parents.",
-    "2. Structured reflection | Students use tools and routines to process their experiences and track their own growth.",
-    "3. Contextual stretch | Every module places students in a setting that asks more of them than the classroom can.",
+    "+ group | An authentic audience | Students present their work to people who care about the outcome: industry professionals, international peers, local communities and parents.",
+    "+ loop | Structured reflection | Students use tools and routines to process their experiences and track their own growth.",
+    "+ up | Contextual stretch | Every module places students in a setting that asks more of them than the classroom can.",
     "# Secondary 1: NX101 Critical Cornerstones | search",
     "For all students.",
     "The Critical Inquiry Project spans Geography, Mathematics and Applied Learning. Students learn to ask good questions, evaluate evidence and communicate findings with confidence.",
@@ -2018,7 +2079,7 @@
     "{globe}",
     "= 8 | exchanges, in 7 places",
     "= Up to 124 | Secondary 3 students each year | 48",
-    "# NX302 Industry Attachment | pin",
+    "# NX302 Industry Attachment | work",
     "Students work on real projects as contributors, mentored over months by professionals.",
     "{sgmap}",
     "= 6 | partners across Singapore",
@@ -2045,36 +2106,65 @@
    "title": "4/5 years at Beatty, at a glance",
    "short": "4/5 years at Beatty",
    "for": "child",
-   "note": "What each year is for: the theme, the service project, the career guidance and the NEXUS module, level by level.",
-   "keys": "cce via values in action ecg education career guidance level theme journey sec 1 2 3 4 5 course discovery work attachment eae",
+   "note": "What each year is for: Grow, Goal, Glow and Go, with the Values in Action projects and career guidance that run through every year.",
+   "keys": "cce head heart hand model character via values in action ecg education career guidance level theme journey sec 1 2 3 4 5 course discovery work attachment eae grow goal glow go 4g roadmap focus year head transition camp leadership obs outward bound exchange subject options post secondary inclusion deaf awareness elderly neighbourhood sustainability sustainable living class initiatives",
    "body": [
-    "A Beattyian's years with us are designed as one journey. Each level has a theme, and the programmes of that year serve it. Knowing the theme of your child's year gives you a way into the conversation at home.",
-    "# Secondary 1: Understanding self | people",
-    "We hope for a positive and committed student with a strong sense of belonging to the school.",
-    "1. Values in Action | Care and respect for the environment: being an advocate and raising environmental awareness in school.",
-    "2. Education and Career Guidance | Self awareness: discovering learning styles and work values.",
-    "3. NEXUS@BTY | NX101 Critical Cornerstones, an inquiry project across Geography, Mathematics and Applied Learning.",
-    "# Secondary 2: Valuing others | hands",
-    "We hope for a team player who values others and shows creativity and critical thinking in solving problems.",
-    "1. Values in Action | Understanding and serving the needs of the elderly in the neighbourhood, with our community partners.",
-    "2. Education and Career Guidance | Exploring careers and making informed subject choices, including Course Discovery Day.",
-    "3. NEXUS@BTY | NX201 Constructive Curiosities, with a focus on generative AI.",
+    "A Beattyian's years with us are designed as one journey. Each year has its own focus: Grow, Goal, Glow and Go. Knowing your child's focus gives you a way into the conversation at home.",
+    "Values in Action and Education and Career Guidance run through every year.",
+    "# Secondary 1: Grow | leaf",
+    "+ target | Our focus | Transition: build confidence.",
+    "+ star | What we hope to do | Help students discover themselves and develop a sense of belonging.",
+    "+ cap | What our teachers do | Connect, reassure and affirm.",
+    "> The question our teachers ask: How can I help students feel that they belong and build confidence?",
+    "What to look out for this year:",
+    "+ tent | Sec 1 Camp",
+    "+ flag | An introduction to leadership",
+    "+ search | NX101 Critical Cornerstones, the first NEXUS@BTY module",
+    "# Secondary 2: Goal | flag",
+    "+ target | Our focus | Subject options and leadership: set goals for growth.",
+    "+ star | What we hope to do | Develop ownership, accountability and self regulation.",
+    "+ cap | What our teachers do | Guide, coach and encourage ownership and action planning.",
+    "> The question our teachers ask: How can I guide students to set meaningful goals and take ownership of their growth?",
+    "What to look out for this year:",
+    "+ basket | Choosing subjects for Secondary 3",
+    "+ bulb | NX201 Constructive Curiosities, with a focus on generative AI",
     "[Read the guide to choosing subjects](#guide/subjects)",
-    "# Secondary 3: Contributing to the community | flag",
-    "We hope for a confident leader who cares for others and contributes actively to the community.",
-    "1. Values in Action | As a class, students identify an area of concern, then plan and carry out a project to address it.",
-    "2. Education and Career Guidance | Exploring and planning: learning journeys to institutions of higher learning and industries, and the Work Attachment Programme.",
-    "3. NEXUS@BTY | For selected students, NX301 Internationalisation or NX302 Industry Attachment, over about 7 months.",
-    "# Secondary 4/5: Embracing national and global challenges | globe",
-    "We hope for a global citizen who is a leader with integrity, rooted to Singapore.",
-    "1. Values in Action | Reflecting on and responding to the needs of the national and global community.",
-    "2. Education and Career Guidance | Planning and deciding on post secondary education: ECG Day, talks and workshops on Early Admissions, polytechnic open house visits and interviewing skills.",
-    "3. NEXUS@BTY | The NEXUS@BTY Conference, in the first week of January, where students present the work they began in Secondary 3.",
+    "# Secondary 3: Glow | sun",
+    "+ target | Our focus | Leadership: lead and contribute.",
+    "+ star | What we hope to do | Empower students to exercise leadership and contribute meaningfully.",
+    "+ cap | What our teachers do | Provide opportunities, challenge and empower.",
+    "> The question our teachers ask: How can I provide opportunities for students to lead and contribute?",
+    "What to look out for this year:",
+    "+ flag | Student Leadership",
+    "+ mountain | Outward Bound Singapore (OBS)",
+    "+ globe | NX301 | An international exchange, for selected students.",
+    "+ work | NX302 | An industry attachment, for selected students.",
+    "[See where NX301 and NX302 take our students](#guide/nexus)",
+    "# Secondary 4/5: Go | up",
+    "+ target | Our focus | Post secondary options: move forward with purpose.",
+    "+ star | What we hope to do | Prepare students to make informed decisions about their future.",
+    "+ cap | What our teachers do | Mentor, inspire and support independent decision making.",
+    "> The question our teachers ask: How can I help students remain resilient and prepare for their future pathways?",
+    "What to look out for this year:",
+    "+ stage | The NEXUS@BTY Conference, in the first week of January, where students present the work they began in Secondary 3",
+    "# Values in Action, every year | hands",
+    "Each level serves a wider circle than the one before.",
+    "+ school | Secondary 1: Our School | Inclusion and Deaf Awareness.",
+    "+ houses | Secondary 2: Our Neighbourhood | Caring for Our Elderly.",
+    "+ group | Secondary 3: Our Wider Community | Class Initiatives.",
+    "+ leaf | Secondary 4/5: Going Beyond | Living Sustainably.",
+    "# Education and Career Guidance, every year | compass",
+    "+ people | Secondary 1 | Self awareness: discovering learning styles and work values.",
+    "+ basket | Secondary 2 | Exploring careers and making informed subject choices, including Course Discovery Day.",
+    "+ work | Secondary 3 | Exploring and planning: learning journeys to institutions of higher learning and industries, and the Work Attachment Programme.",
+    "+ road | Secondary 4/5 | Planning and deciding on post secondary education: ECG Day, talks and workshops on Early Admissions, polytechnic open house visits and interviewing skills.",
     "# How character is taught | heart",
-    "Character and Citizenship Education has curriculum time every Wednesday and on some Thursdays, one hour a lesson. Our model is Head, Heart and Hand: we teach the values, engage the will to do right, and give our students the chance to practise.",
-    "~ Head: know > Heart: care > Hand: act",
+    "Character and Citizenship Education has curriculum time every Wednesday and on some Thursdays, one hour a lesson. We follow the Head, Heart and Hand model.",
+    "+ head | Head | Actively impart the school's core values and social emotional competencies.",
+    "+ heart | Heart | Engage students' emotions in wanting to do the right thing.",
+    "+ hand | Hand | Provide opportunities for them to practise the acquired skills and values.",
     "# Ask your child | ask",
-    "* What is your level's theme this year, and where have you seen it in school?",
+    "* What is your focus this year: Grow, Goal, Glow or Go? Where have you seen it in school?",
     "* Who did your class serve, and what did you learn from them?",
     "* What is one job you learnt about that you had never heard of?"
    ],
@@ -2199,23 +2289,72 @@
     "= 2.45pm | opens, Monday to Thursday",
     "= 1.00pm | opens on Friday",
     "= 5.00pm | closes",
-    "* Academic support: the Homework Café and the Study Support programme",
-    "* Competitions within the school: board games and sports",
-    "* Workshops on craft, soft skills and life skills",
-    "* Values in Action activities and the Bully Free Campaign",
+    "+ book | Academic support: the Homework Café and the Study Support programme",
+    "+ ball | Competitions within the school: board games and sports",
+    "+ tool | Workshops on craft, soft skills and life skills",
+    "+ hands | Values in Action activities and the Bully Free Campaign",
     "# Family Matters@School | heart",
     "We partner the Ministry of Social and Family Development to offer parenting talks and workshops, conducted by trained instructors and professional counsellors.",
     "Under this, the school runs the Positive Parenting Programme (Triple P). Parents of Secondary 1 and 2 students receive an invitation each January asking about their parenting needs.",
-    "# The Parent Support Group | people",
+    "# The Parent Support Group | group",
     "Our PSG is a group of parents who believe that a thriving school community is built on the involvement and support of parents. There is no membership fee.",
-    "1. Engage | Looking after a parent's own wellbeing, through sessions, resources and discussion.",
-    "2. Encourage | Bonding between parent and child, through events and activities.",
-    "3. Enrich | Workshops and tea sessions, where parents connect, share and support one another.",
+    "+ heart | Engage | Looking after a parent's own wellbeing, through sessions, resources and discussion.",
+    "+ hands | Encourage | Bonding between parent and child, through events and activities.",
+    "+ bulb | Enrich | Workshops and tea sessions, where parents connect, share and support one another.",
     "[Join the PSG, on the school website](https://www.beattysec.moe.edu.sg/our-community/psg/)",
     "[Hear from our PSG and alumni](#voices)"
    ],
    "art": "care",
    "ico": "heart"
+  },
+  {
+   "id": "insurance",
+   "title": "Student insurance: what is covered, and how to claim",
+   "short": "Student insurance",
+   "for": "school",
+   "note": "MOE's accident insurance for students in 2027: how to claim, when your child is covered, and the limits.",
+   "keys": "insurance gpa group personal accident income claim injury hospital clinic dental physiotherapy tcm receipts annex b fact sheet limits",
+   "body": [
+    "The MOE Group Personal Accident insurance covers our students for injuries caused by accidents. You pay the clinic or hospital first, then claim the money back, up to the limits.",
+    "# How to claim | pen",
+    "{howto:claim}",
+    "[Open the claims website](https://studentgpa.incomegroupins.com.sg)",
+    "# What to have ready | news",
+    "+ coin | Tax invoices and receipts | For every visit.",
+    "+ heart | Discharge summary, day surgery form or doctor's report | For a hospital stay or day surgery.",
+    "+ shield | Police report | If there is one.",
+    "+ mail | Settlement letter | If another insurer or your employer has paid part of the bills.",
+    "> We submit the school's incident report. The insurer may ask for other documents.",
+    "# When your child is covered | shield",
+    "+ school | In school | Anywhere in the school.",
+    "+ ball | At school activities | CCA, sports and trips, at any hour, in Singapore or overseas.",
+    "+ tablet | During Home Based Learning | It counts as a school activity.",
+    "+ pin | On the way | Between home and school, or home and the school activity.",
+    "> For an accident overseas, your child must also see a doctor within 7 days of returning to Singapore.",
+    "# What it pays, at most | coin",
+    "= $13,000 | medical expenses in all",
+    "= $2,150 | of it for outpatient care",
+    "= $10,850 | of it for inpatient care",
+    "Traditional Chinese Medicine | Up to $400, within the outpatient limit",
+    "Dental treatment | Up to $4,000, within the medical limit",
+    "Hospital room and board | Up to $120 a day, within the inpatient limit",
+    "Hospital stay allowance | $50 a day, for up to 50 days",
+    "Mobility aids, prostheses and implants | Up to $5,000, with a doctor's prescription or memo",
+    "> Costs above the limits are paid by the family. Private hospitals usually cost more, so we strongly recommend public ones.",
+    "Death and permanent disability, including serious burns, are also covered. The amounts are in the fact sheet.",
+    "# What is not covered | ask",
+    "* An injury that was not caused by an accident.",
+    "* Private physiotherapy. Physiotherapy at a public hospital's specialist clinic is covered.",
+    "* Alternative treatment, such as a chiropractor or podiatrist.",
+    "* Medicine or mobility aids that were not prescribed.",
+    "* Treatment more than 365 days after the accident.",
+    "> A few illnesses are covered as well: food poisoning, heat injuries, and certain infectious diseases caught in school or at a school activity.",
+    "# The full fact sheet | book",
+    "The fact sheet has every limit and condition for 2027. The terms of the policy itself are in the master contract.",
+    "[Read the fact sheet](media/2027/insurance-fact-sheet.pdf)",
+    "For questions about a claim, call Income Insurance on 6788 1777, Monday to Friday, 9.00am to 6.00pm. It is closed on public holidays."
+   ],
+   "ico": "shield"
   },
   {
    "id": "learn",
@@ -2229,9 +2368,9 @@
     "This is for every learning experience, not only for academic subjects. A student learns in the same way in class, in CCA, at camp and at home.",
     "# Three pillars | bulb",
     "{pillars}",
-    "1. Acquisition | Taking in knowledge and skills well, with methods grounded in the science of learning and the good use of feedback.",
-    "2. Application | Using what is learnt in real contexts, across subjects, on issues that matter locally and globally.",
-    "3. Metacognition | Thinking about one's own thinking: reflecting, setting goals and adjusting. We use the GROW model for this.",
+    "+ book | Acquisition | Taking in knowledge and skills well, with methods grounded in the science of learning and the good use of feedback.",
+    "+ tool | Application | Using what is learnt in real contexts, across subjects, on issues that matter locally and globally.",
+    "+ head | Metacognition | Thinking about one's own thinking: reflecting, setting goals and adjusting. We use the GROW model for this.",
     "# The Beattyians' Learning Practice | loop",
     "Every learning experience asks three things of a student: to prepare for it, to participate in it, and to process it afterwards.",
     "Process leads back to Prepare. What a student takes from one match, one rehearsal or one lesson is what they bring to the next.",
@@ -3170,12 +3309,12 @@
   },
   {
    "t": "PES",
-   "m": "Parent Engagement Session. Held in Term 1 for Sec 1 and Sec 2 parents.",
+   "m": "Parent Engagement Session. Held in Term 1, one for each level.",
    "k": "meet teachers briefing"
   },
   {
    "t": "PTM",
-   "m": "Parent Teacher Meeting. Held in Term 1 for Sec 3 and Sec 4/5 parents, and at the end of each semester, to speak with your child's Form Teachers about progress in school.",
+   "m": "Parent Teacher Meeting. Held at the end of each semester, to speak with your child's Form Teachers about progress in school.",
    "k": "meet teachers"
   },
   {
